@@ -191,9 +191,16 @@ test('media deletion cannot break a property cover and removes detached local ob
     assert.equal((await service.remove(asset.id)).status,'deleted');
   } finally { await Property.deleteOne({_id:property.id}); await MediaAsset.deleteOne({_id:asset.id}); }
 });
-test('synthetic QA fallback cannot execute in production', () => {
-  const { durableQaMedia } = require('../src/modules/properties/property.service');
-  const qa = { tags:['qa:media-heavy'], media:[{url:'https://dnbhomesbackend.onrender.com/media/old.jpg',type:'image'}] };
-  assert.equal(durableQaMedia(qa,'production'),qa);
-  assert.equal(durableQaMedia(qa,'staging').media.length,25);
+test('QA listings are hidden outside local development', () => {
+  const { hideQa } = require('../src/modules/properties/property.service');
+  assert.deepEqual(hideQa('development'), {});
+  for (const env of ['staging', 'production', 'test']) assert.ok(hideQa(env).tags.$not.test('qa:media-heavy'));
+});
+test('a visitor counts as one view per listing per hour', () => {
+  const { firstViewInWindow } = require('../src/modules/properties/property.service');
+  const t = 1_000_000;
+  assert.equal(firstViewInWindow('p1', '1.2.3.4', t), true);
+  assert.equal(firstViewInWindow('p1', '1.2.3.4', t + 1000), false);
+  assert.equal(firstViewInWindow('p1', '5.6.7.8', t + 1000), true);
+  assert.equal(firstViewInWindow('p1', '1.2.3.4', t + 60 * 60 * 1000 + 1), true);
 });

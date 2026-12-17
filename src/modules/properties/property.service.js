@@ -41,62 +41,29 @@ const pick = (body) =>
       .map((key) => [key, body[key]]),
   );
 
-const QA_MEDIA_HOST = "https://dnbhomeswebsite-psi.vercel.app";
-const QA_MEDIA_IMAGE_PATHS = [
-  "/images/uganda/showcase/optimized-apartments-home.jpg",
-  "/images/uganda/showcase/optimized-bweyale-garden.jpg",
-  "/images/uganda/showcase/optimized-entebbe-apartment.jpg",
-  "/images/uganda/showcase/optimized-fort-portal-house.jpg",
-  "/images/uganda/showcase/optimized-garden.jpg",
-  "/images/uganda/showcase/optimized-gated-home.jpg",
-  "/images/uganda/showcase/optimized-grassland.jpg",
-  "/images/uganda/showcase/optimized-home-setting.jpg",
-  "/images/uganda/showcase/optimized-hotel-building.jpg",
-  "/images/uganda/showcase/optimized-kampala-commercial.jpg",
-  "/images/uganda/showcase/optimized-kololo-apartments.jpg",
-  "/images/uganda/showcase/optimized-kololo-block.jpg",
-  "/images/uganda/showcase/optimized-mukono-house.jpg",
-  "/images/uganda/showcase/optimized-muzigo.jpg",
-  "/images/uganda/showcase/optimized-rental-interior.jpg",
-  "/images/uganda/showcase/optimized-single-room.jpg",
-  "/images/uganda/showcase/optimized-urban-home.jpg",
-  "/images/uganda/gated-home.jpg",
-  "/images/uganda/grassland.jpg",
-  "/images/uganda/hotel-building.jpg",
-];
-const QA_MEDIA_VIDEO_PATHS = [1, 2, 3, 4, 5].map(
-  (index) => `/qa/video-${index}.webm`,
-);
-function durableQaMedia(item, environment = require("../../config/env").env) {
-  if (environment === "production") return item;
-  const plain = item?.toObject ? item.toObject() : item;
-  if (
-    !plain ||
-    !Array.isArray(plain.tags) ||
-    !plain.tags.includes("qa:media-heavy")
-  )
-    return item;
-  const hasEphemeralMedia =
-    Array.isArray(plain.media) &&
-    plain.media.some(
-      (entry) =>
-        typeof entry?.url === "string" &&
-        /^https:\/\/dnbhomesbackend\.onrender\.com\/media\//.test(entry.url),
-    );
-  if (!hasEphemeralMedia) return item;
-  const media = [
-    ...QA_MEDIA_IMAGE_PATHS.map((path, index) => ({
-      type: "image",
-      url: `${QA_MEDIA_HOST}${path}`,
-      alt: `Synthetic QA property image ${index + 1}`,
-    })),
-    ...QA_MEDIA_VIDEO_PATHS.map((path, index) => ({
-      type: "video",
-      url: `${QA_MEDIA_HOST}${path}`,
-      alt: `Synthetic QA property video ${index + 1}`,
-    })),
-  ];
-  return { ...plain, media, cover: media[0] };
+// Listings tagged "qa:*" exist only to exercise the product. They stay
+// visible in local development and are hidden from every public surface
+// everywhere else, including the free "staging" deployment real people use.
+function hideQa(environment = require("../../config/env").env) {
+  return environment === "development" ? {} : { tags: { $not: /^qa:/ } };
+}
+
+// A view counts once per visitor per listing per hour, so refreshes and
+// prefetches cannot inflate "popular".
+const VIEW_WINDOW_MS = 60 * 60 * 1000;
+const recentViews = new Map();
+function firstViewInWindow(propertyId, viewer, now = Date.now()) {
+  if (!viewer) return true;
+  const key = `${propertyId}:${viewer}`;
+  const last = recentViews.get(key);
+  if (last && now - last < VIEW_WINDOW_MS) return false;
+  recentViews.set(key, now);
+  if (recentViews.size > 50000) {
+    for (const [entry, at] of recentViews)
+      if (now - at >= VIEW_WINDOW_MS) recentViews.delete(entry);
+    if (recentViews.size > 50000) recentViews.clear();
+  }
+  return true;
 }
 
 async function uniqueSlug(title, ignoredId) {
@@ -114,7 +81,11 @@ async function uniqueSlug(title, ignoredId) {
 }
 
 function publicFilter(query) {
-  const filter = { status: "published", ...require("./availability").publicVisibility() };
+  const filter = {
+    status: "published",
+    ...require("./availability").publicVisibility(),
+    ...hideQa(),
+  };
   for (const field of ["purpose", "type", "featured"])
     if (query[field] !== undefined) filter[field] = query[field];
   for (const field of ["country", "region", "district", "area"])
@@ -299,23 +270,29 @@ async function listPublic(query) {
     Property.countDocuments(filter).maxTimeMS(3000),
   ]);
   return {
-    data: data.map((item) => durableQaMedia(item)),
+    data,
     pagination: { page, limit, total, pages: Math.ceil(total / limit) },
   };
 }
 
-async function getPublic(idOrSlug) {
+async function getPublic(idOrSlug, viewer) {
   const selector = mongoose.isValidObjectId(idOrSlug)
     ? { _id: idOrSlug }
     : { slug: idOrSlug };
-  const item = await Property.findOne({ ...selector, status: "published", ...require("./availability").publicVisibility() })
+  const item = await Property.findOne({
+    ...selector,
+    status: "published",
+    ...require("./availability").publicVisibility(),
+    ...hideQa(),
+  })
     .populate("agent agency")
     .lean();
   if (!item) throw notFound("Property not found");
-  void Property.updateOne({ _id: item._id }, { $inc: { viewCount: 1 } }).catch(
-    () => {},
-  );
-  return durableQaMedia(item);
+  if (firstViewInWindow(String(item._id), viewer))
+    void Property.updateOne({ _id: item._id }, { $inc: { viewCount: 1 } }).catch(
+      () => {},
+    );
+  return item;
 }
 
 async function listAdmin(query) {
@@ -363,7 +340,7 @@ async function listAdmin(query) {
     Property.countDocuments(filter),
   ]);
   return {
-    data: data.map((item) => durableQaMedia(item)),
+    data,
     pagination: { page, limit, total, pages: Math.ceil(total / limit) },
   };
 }
@@ -405,11 +382,12 @@ async function getAdmin(id) {
     throw badRequest("Invalid property identifier");
   const item = await Property.findById(id).populate("agent agency");
   if (!item) throw notFound("Property not found");
-  return durableQaMedia(item);
+  return item;
 }
 
 module.exports = {
-  durableQaMedia,
+  hideQa,
+  firstViewInWindow,
   listPublic,
   getPublic,
   listAdmin,
