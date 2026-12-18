@@ -1,0 +1,5201 @@
+{
+ "version": "showcase-v2",
+ "media": {
+  "v3891": {
+   "type": "video",
+   "file": "v3891.mp4",
+   "alt": "Video tour clip: water coming out of a tap in a sink",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/water-coming-out-of-a-tap-in-a-sink-3891/"
+  },
+  "v3891-1": {
+   "type": "image",
+   "file": "v3891-1.jpg",
+   "alt": "Still from the video tour: water coming out of a tap in a sink",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3891-2": {
+   "type": "image",
+   "file": "v3891-2.jpg",
+   "alt": "Still from the video tour: water coming out of a tap in a sink",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3891-3": {
+   "type": "image",
+   "file": "v3891-3.jpg",
+   "alt": "Still from the video tour: water coming out of a tap in a sink",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c029": {
+   "type": "image",
+   "file": "c029.jpg",
+   "alt": "Illustrative Uganda photograph: Home & Habitat, Uganda. Not the exact listing.",
+   "credit": "Home & Habitat, Uganda — Chapelle musa, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Home_%26_Habitat,_Uganda.jpg"
+  },
+  "v10342": {
+   "type": "video",
+   "file": "v10342.mp4",
+   "alt": "Video tour clip: jets of water falling from the shower",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/jets-of-water-falling-from-the-shower-10342/"
+  },
+  "v10342-1": {
+   "type": "image",
+   "file": "v10342-1.jpg",
+   "alt": "Still from the video tour: jets of water falling from the shower",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v10342-2": {
+   "type": "image",
+   "file": "v10342-2.jpg",
+   "alt": "Still from the video tour: jets of water falling from the shower",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v10342-3": {
+   "type": "image",
+   "file": "v10342-3.jpg",
+   "alt": "Still from the video tour: jets of water falling from the shower",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c030": {
+   "type": "image",
+   "file": "c030.jpg",
+   "alt": "Illustrative Uganda photograph: Home and Habitat, semi permanent house, Uganda. Not the exact listing.",
+   "credit": "Home and Habitat, semi permanent house, Uganda — Chapelle musa, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Home_and_Habitat,_semi_permanent_house,_Uganda.jpg"
+  },
+  "v3977": {
+   "type": "video",
+   "file": "v3977.mp4",
+   "alt": "Video tour clip: view of a window with a curtain",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/view-of-a-window-with-a-curtain-3977/"
+  },
+  "v3977-1": {
+   "type": "image",
+   "file": "v3977-1.jpg",
+   "alt": "Still from the video tour: view of a window with a curtain",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3977-2": {
+   "type": "image",
+   "file": "v3977-2.jpg",
+   "alt": "Still from the video tour: view of a window with a curtain",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3977-3": {
+   "type": "image",
+   "file": "v3977-3.jpg",
+   "alt": "Still from the video tour: view of a window with a curtain",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c039": {
+   "type": "image",
+   "file": "c039.jpg",
+   "alt": "Illustrative Uganda photograph: Kinawataka Slums. Not the exact listing.",
+   "credit": "Kinawataka Slums — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Kinawataka_Slums.jpg"
+  },
+  "v3978": {
+   "type": "video",
+   "file": "v3978.mp4",
+   "alt": "Video tour clip: view from a window of the night outside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/view-from-a-window-of-the-night-outside-3978/"
+  },
+  "v3978-1": {
+   "type": "image",
+   "file": "v3978-1.jpg",
+   "alt": "Still from the video tour: view from a window of the night outside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3978-2": {
+   "type": "image",
+   "file": "v3978-2.jpg",
+   "alt": "Still from the video tour: view from a window of the night outside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3978-3": {
+   "type": "image",
+   "file": "v3978-3.jpg",
+   "alt": "Still from the video tour: view from a window of the night outside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c044": {
+   "type": "image",
+   "file": "c044.jpg",
+   "alt": "Illustrative Uganda photograph: Slum Life in Naguru. Not the exact listing.",
+   "credit": "Slum Life in Naguru — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Slum_Life_in_Naguru.jpg"
+  },
+  "v2846": {
+   "type": "video",
+   "file": "v2846.mp4",
+   "alt": "Video tour clip: window on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/window-on-a-rainy-day-2846/"
+  },
+  "v2846-1": {
+   "type": "image",
+   "file": "v2846-1.jpg",
+   "alt": "Still from the video tour: window on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v2846-2": {
+   "type": "image",
+   "file": "v2846-2.jpg",
+   "alt": "Still from the video tour: window on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v2846-3": {
+   "type": "image",
+   "file": "v2846-3.jpg",
+   "alt": "Still from the video tour: window on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c059": {
+   "type": "image",
+   "file": "c059.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala 2009-08-27 10-55-21. Not the exact listing.",
+   "credit": "Kampala 2009-08-27 10-55-21 — Simisa (talk · contribs), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Kampala_2009-08-27_10-55-21.JPG"
+  },
+  "v3112": {
+   "type": "video",
+   "file": "v3112.mp4",
+   "alt": "Video tour clip: interior of a department room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/interior-of-a-department-room-3112/"
+  },
+  "v3112-1": {
+   "type": "image",
+   "file": "v3112-1.jpg",
+   "alt": "Still from the video tour: interior of a department room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3112-2": {
+   "type": "image",
+   "file": "v3112-2.jpg",
+   "alt": "Still from the video tour: interior of a department room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3112-3": {
+   "type": "image",
+   "file": "v3112-3.jpg",
+   "alt": "Still from the video tour: interior of a department room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c072": {
+   "type": "image",
+   "file": "c072.jpg",
+   "alt": "Illustrative Uganda photograph: A Slum View In Naguru Homeland 01. Not the exact listing.",
+   "credit": "A Slum View In Naguru Homeland 01 — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_Slum_View_In_Naguru_Homeland_01.jpg"
+  },
+  "v4029": {
+   "type": "video",
+   "file": "v4029.mp4",
+   "alt": "Video tour clip: interior of a room with terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/interior-of-a-room-with-terrace-4029/"
+  },
+  "v4029-1": {
+   "type": "image",
+   "file": "v4029-1.jpg",
+   "alt": "Still from the video tour: interior of a room with terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4029-2": {
+   "type": "image",
+   "file": "v4029-2.jpg",
+   "alt": "Still from the video tour: interior of a room with terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4029-3": {
+   "type": "image",
+   "file": "v4029-3.jpg",
+   "alt": "Still from the video tour: interior of a room with terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c013": {
+   "type": "image",
+   "file": "c013.jpg",
+   "alt": "Illustrative Uganda photograph: Apartment in Entebbe Uganda. Not the exact listing.",
+   "credit": "Apartment in Entebbe Uganda — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Apartment_in_Entebbe_Uganda.jpg"
+  },
+  "v22255": {
+   "type": "video",
+   "file": "v22255.mp4",
+   "alt": "Video tour clip: lights switching on and off in an apartment",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/lights-switching-on-and-off-in-an-apartment-22255/"
+  },
+  "v22255-1": {
+   "type": "image",
+   "file": "v22255-1.jpg",
+   "alt": "Still from the video tour: lights switching on and off in an apartment",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v22255-2": {
+   "type": "image",
+   "file": "v22255-2.jpg",
+   "alt": "Still from the video tour: lights switching on and off in an apartment",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v22255-3": {
+   "type": "image",
+   "file": "v22255-3.jpg",
+   "alt": "Still from the video tour: lights switching on and off in an apartment",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c084": {
+   "type": "image",
+   "file": "c084.jpg",
+   "alt": "Illustrative Uganda photograph: A Slum View In Naguru Homeland 13. Not the exact listing.",
+   "credit": "A Slum View In Naguru Homeland 13 — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_Slum_View_In_Naguru_Homeland_13.jpg"
+  },
+  "v3111": {
+   "type": "video",
+   "file": "v3111.mp4",
+   "alt": "Video tour clip: master bedroom and window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/master-bedroom-and-window-3111/"
+  },
+  "v3111-1": {
+   "type": "image",
+   "file": "v3111-1.jpg",
+   "alt": "Still from the video tour: master bedroom and window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3111-2": {
+   "type": "image",
+   "file": "v3111-2.jpg",
+   "alt": "Still from the video tour: master bedroom and window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3111-3": {
+   "type": "image",
+   "file": "v3111-3.jpg",
+   "alt": "Still from the video tour: master bedroom and window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c032": {
+   "type": "image",
+   "file": "c032.jpg",
+   "alt": "Illustrative Uganda photograph: Apartment block in kololo Kampala. Not the exact listing.",
+   "credit": "Apartment block in kololo Kampala — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Apartment_block_in_kololo_Kampala.jpg"
+  },
+  "v4198": {
+   "type": "video",
+   "file": "v4198.mp4",
+   "alt": "Video tour clip: pan shot of the interior of a hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/pan-shot-of-the-interior-of-a-hotel-room-4198/"
+  },
+  "v4198-1": {
+   "type": "image",
+   "file": "v4198-1.jpg",
+   "alt": "Still from the video tour: pan shot of the interior of a hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4198-2": {
+   "type": "image",
+   "file": "v4198-2.jpg",
+   "alt": "Still from the video tour: pan shot of the interior of a hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4198-3": {
+   "type": "image",
+   "file": "v4198-3.jpg",
+   "alt": "Still from the video tour: pan shot of the interior of a hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c019": {
+   "type": "image",
+   "file": "c019.jpg",
+   "alt": "Illustrative Uganda photograph: Dawa Village. Not the exact listing.",
+   "credit": "Dawa Village — UganQuote, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Dawa_Village.jpg"
+  },
+  "v254": {
+   "type": "video",
+   "file": "v254.mp4",
+   "alt": "Video tour clip: clouds behind an apartment building",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/clouds-behind-an-apartment-building-254/"
+  },
+  "v254-1": {
+   "type": "image",
+   "file": "v254-1.jpg",
+   "alt": "Still from the video tour: clouds behind an apartment building",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v254-2": {
+   "type": "image",
+   "file": "v254-2.jpg",
+   "alt": "Still from the video tour: clouds behind an apartment building",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v254-3": {
+   "type": "image",
+   "file": "v254-3.jpg",
+   "alt": "Still from the video tour: clouds behind an apartment building",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c105": {
+   "type": "image",
+   "file": "c105.jpg",
+   "alt": "Illustrative Uganda photograph: Homes and Habitats in Naguru, Kampala. Not the exact listing.",
+   "credit": "Homes and Habitats in Naguru, Kampala — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Homes_and_Habitats_in_Naguru,_Kampala.jpg"
+  },
+  "v3094": {
+   "type": "video",
+   "file": "v3094.mp4",
+   "alt": "Video tour clip: black stairs and a large window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/black-stairs-and-a-large-window-3094/"
+  },
+  "v3094-1": {
+   "type": "image",
+   "file": "v3094-1.jpg",
+   "alt": "Still from the video tour: black stairs and a large window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3094-2": {
+   "type": "image",
+   "file": "v3094-2.jpg",
+   "alt": "Still from the video tour: black stairs and a large window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3094-3": {
+   "type": "image",
+   "file": "v3094-3.jpg",
+   "alt": "Still from the video tour: black stairs and a large window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c034": {
+   "type": "image",
+   "file": "c034.jpg",
+   "alt": "Illustrative Uganda photograph: Apartments in Kampala City, Uganda. Not the exact listing.",
+   "credit": "Apartments in Kampala City, Uganda — Chapelle musa, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Apartments_in_Kampala_City,_Uganda.jpg"
+  },
+  "v4047": {
+   "type": "video",
+   "file": "v4047.mp4",
+   "alt": "Video tour clip: boutique hotel room and terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/boutique-hotel-room-and-terrace-4047/"
+  },
+  "v4047-1": {
+   "type": "image",
+   "file": "v4047-1.jpg",
+   "alt": "Still from the video tour: boutique hotel room and terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4047-2": {
+   "type": "image",
+   "file": "v4047-2.jpg",
+   "alt": "Still from the video tour: boutique hotel room and terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4047-3": {
+   "type": "image",
+   "file": "v4047-3.jpg",
+   "alt": "Still from the video tour: boutique hotel room and terrace",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c033": {
+   "type": "image",
+   "file": "c033.jpg",
+   "alt": "Illustrative Uganda photograph: Apartments Found In Kololo. Not the exact listing.",
+   "credit": "Apartments Found In Kololo — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Apartments_Found_In_Kololo.jpg"
+  },
+  "v34613": {
+   "type": "video",
+   "file": "v34613.mp4",
+   "alt": "Video tour clip: corridor of an elegant hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/corridor-of-an-elegant-hotel-34613/"
+  },
+  "v34613-1": {
+   "type": "image",
+   "file": "v34613-1.jpg",
+   "alt": "Still from the video tour: corridor of an elegant hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v34613-2": {
+   "type": "image",
+   "file": "v34613-2.jpg",
+   "alt": "Still from the video tour: corridor of an elegant hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v34613-3": {
+   "type": "image",
+   "file": "v34613-3.jpg",
+   "alt": "Still from the video tour: corridor of an elegant hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c110": {
+   "type": "image",
+   "file": "c110.jpg",
+   "alt": "Illustrative Uganda photograph: Facade of Villa Under Construction. Not the exact listing.",
+   "credit": "Facade of Villa Under Construction — https://www.flickr.com/photos/adam_jones/, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); source: https://commons.wikimedia.org/wiki/File:Facade_of_Villa_Under_Construction.jpg"
+  },
+  "v4196": {
+   "type": "video",
+   "file": "v4196.mp4",
+   "alt": "Video tour clip: luxury hotel room panning shot",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/luxury-hotel-room-panning-shot-4196/"
+  },
+  "v4196-1": {
+   "type": "image",
+   "file": "v4196-1.jpg",
+   "alt": "Still from the video tour: luxury hotel room panning shot",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4196-2": {
+   "type": "image",
+   "file": "v4196-2.jpg",
+   "alt": "Still from the video tour: luxury hotel room panning shot",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4196-3": {
+   "type": "image",
+   "file": "v4196-3.jpg",
+   "alt": "Still from the video tour: luxury hotel room panning shot",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c127": {
+   "type": "image",
+   "file": "c127.jpg",
+   "alt": "Illustrative Uganda photograph: The Uganda Hotel and Tourism Training Institute (UHTTI) hotel projects in Jinja City. Not the exact listing.",
+   "credit": "The Uganda Hotel and Tourism Training Institute (UHTTI) hotel projects in Jinja City — Ssemmanda will, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en); source: https://commons.wikimedia.org/wiki/File:The_Uganda_Hotel_and_Tourism_Training_Institute_(UHTTI)_hotel_projects_in_Jinja_City.jpg"
+  },
+  "v4030": {
+   "type": "video",
+   "file": "v4030.mp4",
+   "alt": "Video tour clip: beautifully decorated hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/beautifully-decorated-hotel-room-4030/"
+  },
+  "v4030-1": {
+   "type": "image",
+   "file": "v4030-1.jpg",
+   "alt": "Still from the video tour: beautifully decorated hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4030-2": {
+   "type": "image",
+   "file": "v4030-2.jpg",
+   "alt": "Still from the video tour: beautifully decorated hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4030-3": {
+   "type": "image",
+   "file": "v4030-3.jpg",
+   "alt": "Still from the video tour: beautifully decorated hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c104": {
+   "type": "image",
+   "file": "c104.jpg",
+   "alt": "Illustrative Uganda photograph: Apartment and office building with car park in Naguru, 2022. Not the exact listing.",
+   "credit": "Apartment and office building with car park in Naguru, 2022 — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Apartment_and_office_building_with_car_park_in_Naguru,_2022.jpg"
+  },
+  "v3114": {
+   "type": "video",
+   "file": "v3114.mp4",
+   "alt": "Video tour clip: terrace of a building at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/terrace-of-a-building-at-night-3114/"
+  },
+  "v3114-1": {
+   "type": "image",
+   "file": "v3114-1.jpg",
+   "alt": "Still from the video tour: terrace of a building at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3114-2": {
+   "type": "image",
+   "file": "v3114-2.jpg",
+   "alt": "Still from the video tour: terrace of a building at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3114-3": {
+   "type": "image",
+   "file": "v3114-3.jpg",
+   "alt": "Still from the video tour: terrace of a building at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c063": {
+   "type": "image",
+   "file": "c063.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala 26.08.2009 12-03-29. Not the exact listing.",
+   "credit": "Kampala 26.08.2009 12-03-29 — Simisa (talk · contribs), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Kampala_26.08.2009_12-03-29.jpg"
+  },
+  "v32412": {
+   "type": "video",
+   "file": "v32412.mp4",
+   "alt": "Video tour clip: building with clothes hanging in the balcony",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/building-with-clothes-hanging-in-the-balcony-32412/"
+  },
+  "v32412-1": {
+   "type": "image",
+   "file": "v32412-1.jpg",
+   "alt": "Still from the video tour: building with clothes hanging in the balcony",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v32412-2": {
+   "type": "image",
+   "file": "v32412-2.jpg",
+   "alt": "Still from the video tour: building with clothes hanging in the balcony",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v32412-3": {
+   "type": "image",
+   "file": "v32412-3.jpg",
+   "alt": "Still from the video tour: building with clothes hanging in the balcony",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c076": {
+   "type": "image",
+   "file": "c076.jpg",
+   "alt": "Illustrative Uganda photograph: A Slum View In Naguru Homeland 05. Not the exact listing.",
+   "credit": "A Slum View In Naguru Homeland 05 — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_Slum_View_In_Naguru_Homeland_05.jpg"
+  },
+  "v2716": {
+   "type": "video",
+   "file": "v2716.mp4",
+   "alt": "Video tour clip: rain falling from the roof on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/rain-falling-from-the-roof-on-a-rainy-day-2716/"
+  },
+  "v2716-1": {
+   "type": "image",
+   "file": "v2716-1.jpg",
+   "alt": "Still from the video tour: rain falling from the roof on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v2716-2": {
+   "type": "image",
+   "file": "v2716-2.jpg",
+   "alt": "Still from the video tour: rain falling from the roof on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v2716-3": {
+   "type": "image",
+   "file": "v2716-3.jpg",
+   "alt": "Still from the video tour: rain falling from the roof on a rainy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c005": {
+   "type": "image",
+   "file": "c005.jpg",
+   "alt": "Illustrative Uganda photograph: A rich man's home in Uganda. Not the exact listing.",
+   "credit": "A rich man's home in Uganda — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_rich_man%27s_home_in_Uganda.jpg"
+  },
+  "v4621": {
+   "type": "video",
+   "file": "v4621.mp4",
+   "alt": "Video tour clip: palm trees moving in the wind",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/palm-trees-moving-in-the-wind-4621/"
+  },
+  "v4621-1": {
+   "type": "image",
+   "file": "v4621-1.jpg",
+   "alt": "Still from the video tour: palm trees moving in the wind",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4621-2": {
+   "type": "image",
+   "file": "v4621-2.jpg",
+   "alt": "Still from the video tour: palm trees moving in the wind",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4621-3": {
+   "type": "image",
+   "file": "v4621-3.jpg",
+   "alt": "Still from the video tour: palm trees moving in the wind",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c027": {
+   "type": "image",
+   "file": "c027.jpg",
+   "alt": "Illustrative Uganda photograph: Gated home in Entebbe Uganda. Not the exact listing.",
+   "credit": "Gated home in Entebbe Uganda — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Gated_home_in_Entebbe_Uganda.jpg"
+  },
+  "v31648": {
+   "type": "video",
+   "file": "v31648.mp4",
+   "alt": "Video tour clip: roofs of a neighborhood in the city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/roofs-of-a-neighborhood-in-the-city-31648/"
+  },
+  "v31648-1": {
+   "type": "image",
+   "file": "v31648-1.jpg",
+   "alt": "Still from the video tour: roofs of a neighborhood in the city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v31648-2": {
+   "type": "image",
+   "file": "v31648-2.jpg",
+   "alt": "Still from the video tour: roofs of a neighborhood in the city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v31648-3": {
+   "type": "image",
+   "file": "v31648-3.jpg",
+   "alt": "Still from the video tour: roofs of a neighborhood in the city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c031": {
+   "type": "image",
+   "file": "c031.jpg",
+   "alt": "Illustrative Uganda photograph: A mansion in Uganda. Not the exact listing.",
+   "credit": "A mansion in Uganda — Okware timothy, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_mansion_in_Uganda.jpg"
+  },
+  "v15318": {
+   "type": "video",
+   "file": "v15318.mp4",
+   "alt": "Video tour clip: stone wall with a metal gate",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/stone-wall-with-a-metal-gate-15318/"
+  },
+  "v15318-1": {
+   "type": "image",
+   "file": "v15318-1.jpg",
+   "alt": "Still from the video tour: stone wall with a metal gate",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v15318-2": {
+   "type": "image",
+   "file": "v15318-2.jpg",
+   "alt": "Still from the video tour: stone wall with a metal gate",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v15318-3": {
+   "type": "image",
+   "file": "v15318-3.jpg",
+   "alt": "Still from the video tour: stone wall with a metal gate",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c058": {
+   "type": "image",
+   "file": "c058.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala - Recreation-Community Center-Gym-Theater - 1965 - DPLA - a782e78a88c4cb2f9630e98a3ee9352c. Not the exact listing.",
+   "credit": "Kampala - Recreation-Community Center-Gym-Theater - 1965 - DPLA - a782e78a88c4cb2f9630e98a3ee9352c — Department of State. Office of the Undersecretary for Management. Bureau of Over, Public domain (); source: https://commons.wikimedia.org/wiki/File:Kampala_-_Recreation-Community_Center-Gym-Theater_-_1965_-_DPLA_-_a782e78a88c4cb2f9630e98a3ee9352c.jpg"
+  },
+  "v6837": {
+   "type": "video",
+   "file": "v6837.mp4",
+   "alt": "Video tour clip: quiet blue pool and palm",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/quiet-blue-pool-and-palm-6837/"
+  },
+  "v6837-1": {
+   "type": "image",
+   "file": "v6837-1.jpg",
+   "alt": "Still from the video tour: quiet blue pool and palm",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v6837-2": {
+   "type": "image",
+   "file": "v6837-2.jpg",
+   "alt": "Still from the video tour: quiet blue pool and palm",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v6837-3": {
+   "type": "image",
+   "file": "v6837-3.jpg",
+   "alt": "Still from the video tour: quiet blue pool and palm",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c175": {
+   "type": "image",
+   "file": "c175.jpg",
+   "alt": "Illustrative Uganda photograph: Hotel Kolping en Masindi (Uganda) 20190916 064421. Not the exact listing.",
+   "credit": "Hotel Kolping en Masindi (Uganda) 20190916 064421 — Josefito123, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Hotel_Kolping_en_Masindi_(Uganda)_20190916_064421.jpg"
+  },
+  "v2120": {
+   "type": "video",
+   "file": "v2120.mp4",
+   "alt": "Video tour clip: misty sunrise over green fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/misty-sunrise-over-green-fields-2120/"
+  },
+  "v2120-1": {
+   "type": "image",
+   "file": "v2120-1.jpg",
+   "alt": "Still from the video tour: misty sunrise over green fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v2120-2": {
+   "type": "image",
+   "file": "v2120-2.jpg",
+   "alt": "Still from the video tour: misty sunrise over green fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v2120-3": {
+   "type": "image",
+   "file": "v2120-3.jpg",
+   "alt": "Still from the video tour: misty sunrise over green fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c120": {
+   "type": "image",
+   "file": "c120.jpg",
+   "alt": "Illustrative Uganda photograph: Sunset Entebbe - WMSE. Not the exact listing.",
+   "credit": "Sunset Entebbe - WMSE — André Costa, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0); source: https://commons.wikimedia.org/wiki/File:Sunset_Entebbe_-_WMSE.jpg"
+  },
+  "v15064": {
+   "type": "video",
+   "file": "v15064.mp4",
+   "alt": "Video tour clip: house keys on a table",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/house-keys-on-a-table-15064/"
+  },
+  "v15064-1": {
+   "type": "image",
+   "file": "v15064-1.jpg",
+   "alt": "Still from the video tour: house keys on a table",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v15064-2": {
+   "type": "image",
+   "file": "v15064-2.jpg",
+   "alt": "Still from the video tour: house keys on a table",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v15064-3": {
+   "type": "image",
+   "file": "v15064-3.jpg",
+   "alt": "Still from the video tour: house keys on a table",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c037": {
+   "type": "image",
+   "file": "c037.jpg",
+   "alt": "Illustrative Uganda photograph: Good Looking Homeland. Not the exact listing.",
+   "credit": "Good Looking Homeland — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Good_Looking_Homeland.jpg"
+  },
+  "v13106": {
+   "type": "video",
+   "file": "v13106.mp4",
+   "alt": "Video tour clip: real state agent showing a property",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/real-state-agent-showing-a-property-13106/"
+  },
+  "v13106-1": {
+   "type": "image",
+   "file": "v13106-1.jpg",
+   "alt": "Still from the video tour: real state agent showing a property",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v13106-2": {
+   "type": "image",
+   "file": "v13106-2.jpg",
+   "alt": "Still from the video tour: real state agent showing a property",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v13106-3": {
+   "type": "image",
+   "file": "v13106-3.jpg",
+   "alt": "Still from the video tour: real state agent showing a property",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c095": {
+   "type": "image",
+   "file": "c095.jpg",
+   "alt": "Illustrative Uganda photograph: A View In Naguru Homeland 31. Not the exact listing.",
+   "credit": "A View In Naguru Homeland 31 — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_View_In_Naguru_Homeland_31.jpg"
+  },
+  "v21812": {
+   "type": "video",
+   "file": "v21812.mp4",
+   "alt": "Video tour clip: opening a door with a hanging key",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/opening-a-door-with-a-hanging-key-21812/"
+  },
+  "v21812-1": {
+   "type": "image",
+   "file": "v21812-1.jpg",
+   "alt": "Still from the video tour: opening a door with a hanging key",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21812-2": {
+   "type": "image",
+   "file": "v21812-2.jpg",
+   "alt": "Still from the video tour: opening a door with a hanging key",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21812-3": {
+   "type": "image",
+   "file": "v21812-3.jpg",
+   "alt": "Still from the video tour: opening a door with a hanging key",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35798": {
+   "type": "video",
+   "file": "v35798.mp4",
+   "alt": "Video tour clip: interior of a large closet very organized",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/interior-of-a-large-closet-very-organized-35798/"
+  },
+  "v35798-1": {
+   "type": "image",
+   "file": "v35798-1.jpg",
+   "alt": "Still from the video tour: interior of a large closet very organized",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35798-2": {
+   "type": "image",
+   "file": "v35798-2.jpg",
+   "alt": "Still from the video tour: interior of a large closet very organized",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35798-3": {
+   "type": "image",
+   "file": "v35798-3.jpg",
+   "alt": "Still from the video tour: interior of a large closet very organized",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c107": {
+   "type": "image",
+   "file": "c107.jpg",
+   "alt": "Illustrative Uganda photograph: Apartment building in Uganda. Not the exact listing.",
+   "credit": "Apartment building in Uganda — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Apartment_building_in_Uganda.jpg"
+  },
+  "v4045": {
+   "type": "video",
+   "file": "v4045.mp4",
+   "alt": "Video tour clip: luxury swimming pool",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/luxury-swimming-pool-4045/"
+  },
+  "v4045-1": {
+   "type": "image",
+   "file": "v4045-1.jpg",
+   "alt": "Still from the video tour: luxury swimming pool",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4045-2": {
+   "type": "image",
+   "file": "v4045-2.jpg",
+   "alt": "Still from the video tour: luxury swimming pool",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4045-3": {
+   "type": "image",
+   "file": "v4045-3.jpg",
+   "alt": "Still from the video tour: luxury swimming pool",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c121": {
+   "type": "image",
+   "file": "c121.jpg",
+   "alt": "Illustrative Uganda photograph: The White House Replica in Uganda. Not the exact listing.",
+   "credit": "The White House Replica in Uganda — Emmasento, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en); source: https://commons.wikimedia.org/wiki/File:The_White_House_Replica_in_Uganda.jpg"
+  },
+  "v4434": {
+   "type": "video",
+   "file": "v4434.mp4",
+   "alt": "Video tour clip: swimming pool on a sunny day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/swimming-pool-on-a-sunny-day-4434/"
+  },
+  "v4434-1": {
+   "type": "image",
+   "file": "v4434-1.jpg",
+   "alt": "Still from the video tour: swimming pool on a sunny day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4434-2": {
+   "type": "image",
+   "file": "v4434-2.jpg",
+   "alt": "Still from the video tour: swimming pool on a sunny day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4434-3": {
+   "type": "image",
+   "file": "v4434-3.jpg",
+   "alt": "Still from the video tour: swimming pool on a sunny day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c181": {
+   "type": "image",
+   "file": "c181.jpg",
+   "alt": "Illustrative Uganda photograph: Musana solview Hotel Kamuli. Not the exact listing.",
+   "credit": "Musana solview Hotel Kamuli — Nsamba keith, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Musana_solview_Hotel_Kamuli.jpg"
+  },
+  "v5565": {
+   "type": "video",
+   "file": "v5565.mp4",
+   "alt": "Video tour clip: cinematic aerial view of countryside meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/cinematic-aerial-view-of-countryside-meadow-5565/"
+  },
+  "v5565-1": {
+   "type": "image",
+   "file": "v5565-1.jpg",
+   "alt": "Still from the video tour: cinematic aerial view of countryside meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v5565-2": {
+   "type": "image",
+   "file": "v5565-2.jpg",
+   "alt": "Still from the video tour: cinematic aerial view of countryside meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v5565-3": {
+   "type": "image",
+   "file": "v5565-3.jpg",
+   "alt": "Still from the video tour: cinematic aerial view of countryside meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c015": {
+   "type": "image",
+   "file": "c015.jpg",
+   "alt": "Illustrative Uganda photograph: Rwebisengo - Flickr - Dave Proffer (8). Not the exact listing.",
+   "credit": "Rwebisengo - Flickr - Dave Proffer (8) — Dave Proffer, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); source: https://commons.wikimedia.org/wiki/File:Rwebisengo_-_Flickr_-_Dave_Proffer_(8).jpg"
+  },
+  "v3874": {
+   "type": "video",
+   "file": "v3874.mp4",
+   "alt": "Video tour clip: village surrounded by fields seen from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/village-surrounded-by-fields-seen-from-the-air-3874/"
+  },
+  "v3874-1": {
+   "type": "image",
+   "file": "v3874-1.jpg",
+   "alt": "Still from the video tour: village surrounded by fields seen from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3874-2": {
+   "type": "image",
+   "file": "v3874-2.jpg",
+   "alt": "Still from the video tour: village surrounded by fields seen from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3874-3": {
+   "type": "image",
+   "file": "v3874-3.jpg",
+   "alt": "Still from the video tour: village surrounded by fields seen from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c004": {
+   "type": "image",
+   "file": "c004.jpg",
+   "alt": "Illustrative Uganda photograph: A permanent house infront of a green mountainous scenery in Rubirizi in western Uganda. Not the exact listing.",
+   "credit": "A permanent house infront of a green mountainous scenery in Rubirizi in western Uganda — BalukuBrian, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_permanent_house_infront_of_a_green_mountainous_scenery_in_Rubirizi_in_western_Uganda.jpg"
+  },
+  "v3971": {
+   "type": "video",
+   "file": "v3971.mp4",
+   "alt": "Video tour clip: sunset behind a building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/sunset-behind-a-building-under-construction-3971/"
+  },
+  "v3971-1": {
+   "type": "image",
+   "file": "v3971-1.jpg",
+   "alt": "Still from the video tour: sunset behind a building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3971-2": {
+   "type": "image",
+   "file": "v3971-2.jpg",
+   "alt": "Still from the video tour: sunset behind a building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3971-3": {
+   "type": "image",
+   "file": "v3971-3.jpg",
+   "alt": "Still from the video tour: sunset behind a building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v11908": {
+   "type": "video",
+   "file": "v11908.mp4",
+   "alt": "Video tour clip: village in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/village-in-africa-11908/"
+  },
+  "v11908-1": {
+   "type": "image",
+   "file": "v11908-1.jpg",
+   "alt": "Still from the video tour: village in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v11908-2": {
+   "type": "image",
+   "file": "v11908-2.jpg",
+   "alt": "Still from the video tour: village in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v11908-3": {
+   "type": "image",
+   "file": "v11908-3.jpg",
+   "alt": "Still from the video tour: village in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c003": {
+   "type": "image",
+   "file": "c003.jpg",
+   "alt": "Illustrative Uganda photograph: A house in the middle of a banana plantation. Not the exact listing.",
+   "credit": "A house in the middle of a banana plantation — BalukuBrian, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_house_in_the_middle_of_a_banana_plantation.jpg"
+  },
+  "v25480": {
+   "type": "video",
+   "file": "v25480.mp4",
+   "alt": "Video tour clip: building frames in a construction site",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/building-frames-in-a-construction-site-25480/"
+  },
+  "v25480-1": {
+   "type": "image",
+   "file": "v25480-1.jpg",
+   "alt": "Still from the video tour: building frames in a construction site",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v25480-2": {
+   "type": "image",
+   "file": "v25480-2.jpg",
+   "alt": "Still from the video tour: building frames in a construction site",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v25480-3": {
+   "type": "image",
+   "file": "v25480-3.jpg",
+   "alt": "Still from the video tour: building frames in a construction site",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c026": {
+   "type": "image",
+   "file": "c026.jpg",
+   "alt": "Illustrative Uganda photograph: Fort Portal Home. Not the exact listing.",
+   "credit": "Fort Portal Home — Timothy Akolamazima, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Fort_Portal_Home.jpg"
+  },
+  "c008": {
+   "type": "image",
+   "file": "c008.jpg",
+   "alt": "Illustrative Uganda photograph: A typical old Heritage design house with a potch. Not the exact listing.",
+   "credit": "A typical old Heritage design house with a potch — MDK-MUSO, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_typical_old_Heritage_design_house_with_a_potch.jpg"
+  },
+  "v4998": {
+   "type": "video",
+   "file": "v4998.mp4",
+   "alt": "Video tour clip: landscape of a large lake during sunset from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/landscape-of-a-large-lake-during-sunset-from-the-air-4998/"
+  },
+  "v4998-1": {
+   "type": "image",
+   "file": "v4998-1.jpg",
+   "alt": "Still from the video tour: landscape of a large lake during sunset from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4998-2": {
+   "type": "image",
+   "file": "v4998-2.jpg",
+   "alt": "Still from the video tour: landscape of a large lake during sunset from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4998-3": {
+   "type": "image",
+   "file": "v4998-3.jpg",
+   "alt": "Still from the video tour: landscape of a large lake during sunset from the air",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c106": {
+   "type": "image",
+   "file": "c106.jpg",
+   "alt": "Illustrative Uganda photograph: Munyoyno overview. Not the exact listing.",
+   "credit": "Munyoyno overview — Wulman83, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Munyoyno_overview.jpg"
+  },
+  "c024": {
+   "type": "image",
+   "file": "c024.jpg",
+   "alt": "Illustrative Uganda photograph: Facing home. Not the exact listing.",
+   "credit": "Facing home — Armup Media, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Facing_home.jpg"
+  },
+  "v35382": {
+   "type": "video",
+   "file": "v35382.mp4",
+   "alt": "Video tour clip: clothing store panning",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/clothing-store-panning-35382/"
+  },
+  "v35382-1": {
+   "type": "image",
+   "file": "v35382-1.jpg",
+   "alt": "Still from the video tour: clothing store panning",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35382-2": {
+   "type": "image",
+   "file": "v35382-2.jpg",
+   "alt": "Still from the video tour: clothing store panning",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35382-3": {
+   "type": "image",
+   "file": "v35382-3.jpg",
+   "alt": "Still from the video tour: clothing store panning",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c062": {
+   "type": "image",
+   "file": "c062.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala 2009-08-27 10-57-16. Not the exact listing.",
+   "credit": "Kampala 2009-08-27 10-57-16 — Simisa (talk · contribs), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Kampala_2009-08-27_10-57-16.JPG"
+  },
+  "v3146": {
+   "type": "video",
+   "file": "v3146.mp4",
+   "alt": "Video tour clip: city lights at sunset",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/city-lights-at-sunset-3146/"
+  },
+  "v3146-1": {
+   "type": "image",
+   "file": "v3146-1.jpg",
+   "alt": "Still from the video tour: city lights at sunset",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3146-2": {
+   "type": "image",
+   "file": "v3146-2.jpg",
+   "alt": "Still from the video tour: city lights at sunset",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3146-3": {
+   "type": "image",
+   "file": "v3146-3.jpg",
+   "alt": "Still from the video tour: city lights at sunset",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c172": {
+   "type": "image",
+   "file": "c172.jpg",
+   "alt": "Illustrative Uganda photograph: Hotel Ashik Mbarara. Not the exact listing.",
+   "credit": "Hotel Ashik Mbarara — B722N, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Hotel_Ashik_Mbarara.jpg"
+  },
+  "v40634": {
+   "type": "video",
+   "file": "v40634.mp4",
+   "alt": "Video tour clip: sunset from a city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/sunset-from-a-city-40634/"
+  },
+  "v40634-1": {
+   "type": "image",
+   "file": "v40634-1.jpg",
+   "alt": "Still from the video tour: sunset from a city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v40634-2": {
+   "type": "image",
+   "file": "v40634-2.jpg",
+   "alt": "Still from the video tour: sunset from a city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v40634-3": {
+   "type": "image",
+   "file": "v40634-3.jpg",
+   "alt": "Still from the video tour: sunset from a city",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c178": {
+   "type": "image",
+   "file": "c178.jpg",
+   "alt": "Illustrative Uganda photograph: Kizungu town in Mbarara City. Not the exact listing.",
+   "credit": "Kizungu town in Mbarara City — B722N, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Kizungu_town_in_Mbarara_City.jpg"
+  },
+  "v21949": {
+   "type": "video",
+   "file": "v21949.mp4",
+   "alt": "Video tour clip: two large warehouses",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/two-large-warehouses-21949/"
+  },
+  "v21949-1": {
+   "type": "image",
+   "file": "v21949-1.jpg",
+   "alt": "Still from the video tour: two large warehouses",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21949-2": {
+   "type": "image",
+   "file": "v21949-2.jpg",
+   "alt": "Still from the video tour: two large warehouses",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21949-3": {
+   "type": "image",
+   "file": "v21949-3.jpg",
+   "alt": "Still from the video tour: two large warehouses",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c160": {
+   "type": "image",
+   "file": "c160.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala 26.08.2009 12-21-08. Not the exact listing.",
+   "credit": "Kampala 26.08.2009 12-21-08 — Simisa (talk · contribs), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Kampala_26.08.2009_12-21-08.jpg"
+  },
+  "v4019": {
+   "type": "video",
+   "file": "v4019.mp4",
+   "alt": "Video tour clip: hotel room with breakfast served",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/hotel-room-with-breakfast-served-4019/"
+  },
+  "v4019-1": {
+   "type": "image",
+   "file": "v4019-1.jpg",
+   "alt": "Still from the video tour: hotel room with breakfast served",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4019-2": {
+   "type": "image",
+   "file": "v4019-2.jpg",
+   "alt": "Still from the video tour: hotel room with breakfast served",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4019-3": {
+   "type": "image",
+   "file": "v4019-3.jpg",
+   "alt": "Still from the video tour: hotel room with breakfast served",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c130": {
+   "type": "image",
+   "file": "c130.jpg",
+   "alt": "Illustrative Uganda photograph: Couples massage room setting. Not the exact listing.",
+   "credit": "Couples massage room setting — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Couples_massage_room_setting.jpg"
+  },
+  "v27662": {
+   "type": "video",
+   "file": "v27662.mp4",
+   "alt": "Video tour clip: looking out from a hotel window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/looking-out-from-a-hotel-window-27662/"
+  },
+  "v27662-1": {
+   "type": "image",
+   "file": "v27662-1.jpg",
+   "alt": "Still from the video tour: looking out from a hotel window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v27662-2": {
+   "type": "image",
+   "file": "v27662-2.jpg",
+   "alt": "Still from the video tour: looking out from a hotel window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v27662-3": {
+   "type": "image",
+   "file": "v27662-3.jpg",
+   "alt": "Still from the video tour: looking out from a hotel window",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4641": {
+   "type": "video",
+   "file": "v4641.mp4",
+   "alt": "Video tour clip: indoor pool with a great view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/indoor-pool-with-a-great-view-4641/"
+  },
+  "v4641-1": {
+   "type": "image",
+   "file": "v4641-1.jpg",
+   "alt": "Still from the video tour: indoor pool with a great view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4641-2": {
+   "type": "image",
+   "file": "v4641-2.jpg",
+   "alt": "Still from the video tour: indoor pool with a great view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4641-3": {
+   "type": "image",
+   "file": "v4641-3.jpg",
+   "alt": "Still from the video tour: indoor pool with a great view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v29526": {
+   "type": "video",
+   "file": "v29526.mp4",
+   "alt": "Video tour clip: stairs heading up through a large hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/stairs-heading-up-through-a-large-hotel-29526/"
+  },
+  "v29526-1": {
+   "type": "image",
+   "file": "v29526-1.jpg",
+   "alt": "Still from the video tour: stairs heading up through a large hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v29526-2": {
+   "type": "image",
+   "file": "v29526-2.jpg",
+   "alt": "Still from the video tour: stairs heading up through a large hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v29526-3": {
+   "type": "image",
+   "file": "v29526-3.jpg",
+   "alt": "Still from the video tour: stairs heading up through a large hotel",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v6773": {
+   "type": "video",
+   "file": "v6773.mp4",
+   "alt": "Video tour clip: swiming pool in resort garden",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/swiming-pool-in-resort-garden-6773/"
+  },
+  "v6773-1": {
+   "type": "image",
+   "file": "v6773-1.jpg",
+   "alt": "Still from the video tour: swiming pool in resort garden",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v6773-2": {
+   "type": "image",
+   "file": "v6773-2.jpg",
+   "alt": "Still from the video tour: swiming pool in resort garden",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v6773-3": {
+   "type": "image",
+   "file": "v6773-3.jpg",
+   "alt": "Still from the video tour: swiming pool in resort garden",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c171": {
+   "type": "image",
+   "file": "c171.jpg",
+   "alt": "Illustrative Uganda photograph: Front view of Premiere Boutique Hotel Kampala. Not the exact listing.",
+   "credit": "Front view of Premiere Boutique Hotel Kampala — Paul atwine, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Front_view_of_Premiere_Boutique_Hotel_Kampala.jpg"
+  },
+  "v4197": {
+   "type": "video",
+   "file": "v4197.mp4",
+   "alt": "Video tour clip: a look inside of an small hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/a-look-inside-of-an-small-hotel-room-4197/"
+  },
+  "v4197-1": {
+   "type": "image",
+   "file": "v4197-1.jpg",
+   "alt": "Still from the video tour: a look inside of an small hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4197-2": {
+   "type": "image",
+   "file": "v4197-2.jpg",
+   "alt": "Still from the video tour: a look inside of an small hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4197-3": {
+   "type": "image",
+   "file": "v4197-3.jpg",
+   "alt": "Still from the video tour: a look inside of an small hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c131": {
+   "type": "image",
+   "file": "c131.jpg",
+   "alt": "Illustrative Uganda photograph: Couples relaxation room at Emotions Spa Kampala. Not the exact listing.",
+   "credit": "Couples relaxation room at Emotions Spa Kampala — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Couples_relaxation_room_at_Emotions_Spa_Kampala.jpg"
+  },
+  "c174": {
+   "type": "image",
+   "file": "c174.jpg",
+   "alt": "Illustrative Uganda photograph: Hotel in Mgahinga Gorilla National Park (8409886481). Not the exact listing.",
+   "credit": "Hotel in Mgahinga Gorilla National Park (8409886481) — SuSanA Secretariat, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); source: https://commons.wikimedia.org/wiki/File:Hotel_in_Mgahinga_Gorilla_National_Park_(8409886481).jpg"
+  },
+  "v24945": {
+   "type": "video",
+   "file": "v24945.mp4",
+   "alt": "Video tour clip: modern houses at the edge of town",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/modern-houses-at-the-edge-of-town-24945/"
+  },
+  "v24945-1": {
+   "type": "image",
+   "file": "v24945-1.jpg",
+   "alt": "Still from the video tour: modern houses at the edge of town",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v24945-2": {
+   "type": "image",
+   "file": "v24945-2.jpg",
+   "alt": "Still from the video tour: modern houses at the edge of town",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v24945-3": {
+   "type": "image",
+   "file": "v24945-3.jpg",
+   "alt": "Still from the video tour: modern houses at the edge of town",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c180": {
+   "type": "image",
+   "file": "c180.jpg",
+   "alt": "Illustrative Uganda photograph: Kyamuhunga Tea Company limited in Bushenyi 02. Not the exact listing.",
+   "credit": "Kyamuhunga Tea Company limited in Bushenyi 02 — B722N, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Kyamuhunga_Tea_Company_limited_in_Bushenyi_02.jpg"
+  },
+  "v4183": {
+   "type": "video",
+   "file": "v4183.mp4",
+   "alt": "Video tour clip: view deck over a city at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/view-deck-over-a-city-at-night-4183/"
+  },
+  "v4183-1": {
+   "type": "image",
+   "file": "v4183-1.jpg",
+   "alt": "Still from the video tour: view deck over a city at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4183-2": {
+   "type": "image",
+   "file": "v4183-2.jpg",
+   "alt": "Still from the video tour: view deck over a city at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4183-3": {
+   "type": "image",
+   "file": "v4183-3.jpg",
+   "alt": "Still from the video tour: view deck over a city at night",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3090": {
+   "type": "video",
+   "file": "v3090.mp4",
+   "alt": "Video tour clip: modern living room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/modern-living-room-with-wooden-furniture-3090/"
+  },
+  "v3090-1": {
+   "type": "image",
+   "file": "v3090-1.jpg",
+   "alt": "Still from the video tour: modern living room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3090-2": {
+   "type": "image",
+   "file": "v3090-2.jpg",
+   "alt": "Still from the video tour: modern living room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3090-3": {
+   "type": "image",
+   "file": "v3090-3.jpg",
+   "alt": "Still from the video tour: modern living room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3110": {
+   "type": "video",
+   "file": "v3110.mp4",
+   "alt": "Video tour clip: minimalist room with gray sofa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/minimalist-room-with-gray-sofa-3110/"
+  },
+  "v3110-1": {
+   "type": "image",
+   "file": "v3110-1.jpg",
+   "alt": "Still from the video tour: minimalist room with gray sofa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3110-2": {
+   "type": "image",
+   "file": "v3110-2.jpg",
+   "alt": "Still from the video tour: minimalist room with gray sofa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3110-3": {
+   "type": "image",
+   "file": "v3110-3.jpg",
+   "alt": "Still from the video tour: minimalist room with gray sofa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3091": {
+   "type": "video",
+   "file": "v3091.mp4",
+   "alt": "Video tour clip: minimalist room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/minimalist-room-with-wooden-furniture-3091/"
+  },
+  "v3091-1": {
+   "type": "image",
+   "file": "v3091-1.jpg",
+   "alt": "Still from the video tour: minimalist room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3091-2": {
+   "type": "image",
+   "file": "v3091-2.jpg",
+   "alt": "Still from the video tour: minimalist room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3091-3": {
+   "type": "image",
+   "file": "v3091-3.jpg",
+   "alt": "Still from the video tour: minimalist room with wooden furniture",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v47286": {
+   "type": "video",
+   "file": "v47286.mp4",
+   "alt": "Video tour clip: backyard of a large villa with a garden and a",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/backyard-of-a-large-villa-with-a-garden-and-a-47286/"
+  },
+  "v47286-1": {
+   "type": "image",
+   "file": "v47286-1.jpg",
+   "alt": "Still from the video tour: backyard of a large villa with a garden and a",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v47286-2": {
+   "type": "image",
+   "file": "v47286-2.jpg",
+   "alt": "Still from the video tour: backyard of a large villa with a garden and a",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v47286-3": {
+   "type": "image",
+   "file": "v47286-3.jpg",
+   "alt": "Still from the video tour: backyard of a large villa with a garden and a",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c117": {
+   "type": "image",
+   "file": "c117.jpg",
+   "alt": "Illustrative Uganda photograph: Residential apartments. Not the exact listing.",
+   "credit": "Residential apartments — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Residential_apartments.jpg"
+  },
+  "v3420": {
+   "type": "video",
+   "file": "v3420.mp4",
+   "alt": "Video tour clip: view from above to houses in the suburbs",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/view-from-above-to-houses-in-the-suburbs-3420/"
+  },
+  "v3420-1": {
+   "type": "image",
+   "file": "v3420-1.jpg",
+   "alt": "Still from the video tour: view from above to houses in the suburbs",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3420-2": {
+   "type": "image",
+   "file": "v3420-2.jpg",
+   "alt": "Still from the video tour: view from above to houses in the suburbs",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3420-3": {
+   "type": "image",
+   "file": "v3420-3.jpg",
+   "alt": "Still from the video tour: view from above to houses in the suburbs",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v25991": {
+   "type": "video",
+   "file": "v25991.mp4",
+   "alt": "Video tour clip: apartments and community gardens",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/apartments-and-community-gardens-25991/"
+  },
+  "v25991-1": {
+   "type": "image",
+   "file": "v25991-1.jpg",
+   "alt": "Still from the video tour: apartments and community gardens",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v25991-2": {
+   "type": "image",
+   "file": "v25991-2.jpg",
+   "alt": "Still from the video tour: apartments and community gardens",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v25991-3": {
+   "type": "image",
+   "file": "v25991-3.jpg",
+   "alt": "Still from the video tour: apartments and community gardens",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v42337": {
+   "type": "video",
+   "file": "v42337.mp4",
+   "alt": "Video tour clip: view from the top of a neighborhood",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/view-from-the-top-of-a-neighborhood-42337/"
+  },
+  "v42337-1": {
+   "type": "image",
+   "file": "v42337-1.jpg",
+   "alt": "Still from the video tour: view from the top of a neighborhood",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v42337-2": {
+   "type": "image",
+   "file": "v42337-2.jpg",
+   "alt": "Still from the video tour: view from the top of a neighborhood",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v42337-3": {
+   "type": "image",
+   "file": "v42337-3.jpg",
+   "alt": "Still from the video tour: view from the top of a neighborhood",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v27773": {
+   "type": "video",
+   "file": "v27773.mp4",
+   "alt": "Video tour clip: opening automatic gates",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/opening-automatic-gates-27773/"
+  },
+  "v27773-1": {
+   "type": "image",
+   "file": "v27773-1.jpg",
+   "alt": "Still from the video tour: opening automatic gates",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v27773-2": {
+   "type": "image",
+   "file": "v27773-2.jpg",
+   "alt": "Still from the video tour: opening automatic gates",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v27773-3": {
+   "type": "image",
+   "file": "v27773-3.jpg",
+   "alt": "Still from the video tour: opening automatic gates",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c115": {
+   "type": "image",
+   "file": "c115.jpg",
+   "alt": "Illustrative Uganda photograph: Panorama of Mansion Property - Showing Wall-and-Razor-Wire Security - Entebbe - Uganda. Not the exact listing.",
+   "credit": "Panorama of Mansion Property - Showing Wall-and-Razor-Wire Security - Entebbe - Uganda — Adam Jones, Ph.D., CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Panorama_of_Mansion_Property_-_Showing_Wall-and-Razor-Wire_Security_-_Entebbe_-_Uganda.jpg"
+  },
+  "v43033": {
+   "type": "video",
+   "file": "v43033.mp4",
+   "alt": "Video tour clip: interior view of a spacious modern kitchen",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/interior-view-of-a-spacious-modern-kitchen-43033/"
+  },
+  "v43033-1": {
+   "type": "image",
+   "file": "v43033-1.jpg",
+   "alt": "Still from the video tour: interior view of a spacious modern kitchen",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v43033-2": {
+   "type": "image",
+   "file": "v43033-2.jpg",
+   "alt": "Still from the video tour: interior view of a spacious modern kitchen",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v43033-3": {
+   "type": "image",
+   "file": "v43033-3.jpg",
+   "alt": "Still from the video tour: interior view of a spacious modern kitchen",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c038": {
+   "type": "image",
+   "file": "c038.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala - Mid-Level Position Residence - 1977 - DPLA - a88225eb2ad090950da9088a14600ced. Not the exact listing.",
+   "credit": "Kampala - Mid-Level Position Residence - 1977 - DPLA - a88225eb2ad090950da9088a14600ced — Department of State. Office of the Undersecretary for Management. Bureau of Over, Public domain (); source: https://commons.wikimedia.org/wiki/File:Kampala_-_Mid-Level_Position_Residence_-_1977_-_DPLA_-_a88225eb2ad090950da9088a14600ced.jpg"
+  },
+  "c047": {
+   "type": "image",
+   "file": "c047.jpg",
+   "alt": "Illustrative Uganda photograph: Beautiful lobby. Not the exact listing.",
+   "credit": "Beautiful lobby — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Beautiful_lobby.jpg"
+  },
+  "v3109": {
+   "type": "video",
+   "file": "v3109.mp4",
+   "alt": "Video tour clip: minimalist room with a couple of beds",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/minimalist-room-with-a-couple-of-beds-3109/"
+  },
+  "v3109-1": {
+   "type": "image",
+   "file": "v3109-1.jpg",
+   "alt": "Still from the video tour: minimalist room with a couple of beds",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3109-2": {
+   "type": "image",
+   "file": "v3109-2.jpg",
+   "alt": "Still from the video tour: minimalist room with a couple of beds",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v3109-3": {
+   "type": "image",
+   "file": "v3109-3.jpg",
+   "alt": "Still from the video tour: minimalist room with a couple of beds",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c135": {
+   "type": "image",
+   "file": "c135.jpg",
+   "alt": "Illustrative Uganda photograph: To the massage room. Not the exact listing.",
+   "credit": "To the massage room — Alvinategyeka, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:To_the_massage_room.jpg"
+  },
+  "v26757": {
+   "type": "video",
+   "file": "v26757.mp4",
+   "alt": "Video tour clip: rotating crystals from the chandelier of a luxurious house",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/rotating-crystals-from-the-chandelier-of-a-luxurious-house-26757/"
+  },
+  "v26757-1": {
+   "type": "image",
+   "file": "v26757-1.jpg",
+   "alt": "Still from the video tour: rotating crystals from the chandelier of a luxurious house",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v26757-2": {
+   "type": "image",
+   "file": "v26757-2.jpg",
+   "alt": "Still from the video tour: rotating crystals from the chandelier of a luxurious house",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v26757-3": {
+   "type": "image",
+   "file": "v26757-3.jpg",
+   "alt": "Still from the video tour: rotating crystals from the chandelier of a luxurious house",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v48394": {
+   "type": "video",
+   "file": "v48394.mp4",
+   "alt": "Video tour clip: flying over suburban houses with quiet streets",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/flying-over-suburban-houses-with-quiet-streets-48394/"
+  },
+  "v48394-1": {
+   "type": "image",
+   "file": "v48394-1.jpg",
+   "alt": "Still from the video tour: flying over suburban houses with quiet streets",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v48394-2": {
+   "type": "image",
+   "file": "v48394-2.jpg",
+   "alt": "Still from the video tour: flying over suburban houses with quiet streets",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v48394-3": {
+   "type": "image",
+   "file": "v48394-3.jpg",
+   "alt": "Still from the video tour: flying over suburban houses with quiet streets",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v20874": {
+   "type": "video",
+   "file": "v20874.mp4",
+   "alt": "Video tour clip: building a brick wall",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/building-a-brick-wall-20874/"
+  },
+  "v20874-1": {
+   "type": "image",
+   "file": "v20874-1.jpg",
+   "alt": "Still from the video tour: building a brick wall",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v20874-2": {
+   "type": "image",
+   "file": "v20874-2.jpg",
+   "alt": "Still from the video tour: building a brick wall",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v20874-3": {
+   "type": "image",
+   "file": "v20874-3.jpg",
+   "alt": "Still from the video tour: building a brick wall",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c098": {
+   "type": "image",
+   "file": "c098.jpg",
+   "alt": "Illustrative Uganda photograph: Abandoned Estate. Not the exact listing.",
+   "credit": "Abandoned Estate — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Abandoned_Estate.jpg"
+  },
+  "c099": {
+   "type": "image",
+   "file": "c099.jpg",
+   "alt": "Illustrative Uganda photograph: Abandoned house in Naguru. Not the exact listing.",
+   "credit": "Abandoned house in Naguru — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Abandoned_house_in_Naguru.jpg"
+  },
+  "c101": {
+   "type": "image",
+   "file": "c101.jpg",
+   "alt": "Illustrative Uganda photograph: Abandoned Structure in Naguru, Kampala by Government. Not the exact listing.",
+   "credit": "Abandoned Structure in Naguru, Kampala by Government — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Abandoned_Structure_in_Naguru,_Kampala_by_Government.jpg"
+  },
+  "v22276": {
+   "type": "video",
+   "file": "v22276.mp4",
+   "alt": "Video tour clip: apartment building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/apartment-building-under-construction-22276/"
+  },
+  "v22276-1": {
+   "type": "image",
+   "file": "v22276-1.jpg",
+   "alt": "Still from the video tour: apartment building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v22276-2": {
+   "type": "image",
+   "file": "v22276-2.jpg",
+   "alt": "Still from the video tour: apartment building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v22276-3": {
+   "type": "image",
+   "file": "v22276-3.jpg",
+   "alt": "Still from the video tour: apartment building under construction",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c102": {
+   "type": "image",
+   "file": "c102.jpg",
+   "alt": "Illustrative Uganda photograph: Abandoned Structure in Naguru. Not the exact listing.",
+   "credit": "Abandoned Structure in Naguru — Micheal Kaluba, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Abandoned_Structure_in_Naguru.jpg"
+  },
+  "v32529": {
+   "type": "video",
+   "file": "v32529.mp4",
+   "alt": "Video tour clip: aerial view of urban apartment buildings",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/aerial-view-of-urban-apartment-buildings-32529/"
+  },
+  "v32529-1": {
+   "type": "image",
+   "file": "v32529-1.jpg",
+   "alt": "Still from the video tour: aerial view of urban apartment buildings",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v32529-2": {
+   "type": "image",
+   "file": "v32529-2.jpg",
+   "alt": "Still from the video tour: aerial view of urban apartment buildings",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v32529-3": {
+   "type": "image",
+   "file": "v32529-3.jpg",
+   "alt": "Still from the video tour: aerial view of urban apartment buildings",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v5291": {
+   "type": "video",
+   "file": "v5291.mp4",
+   "alt": "Video tour clip: abandoned and run down house in a beautiful meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/abandoned-and-run-down-house-in-a-beautiful-meadow-5291/"
+  },
+  "v5291-1": {
+   "type": "image",
+   "file": "v5291-1.jpg",
+   "alt": "Still from the video tour: abandoned and run down house in a beautiful meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v5291-2": {
+   "type": "image",
+   "file": "v5291-2.jpg",
+   "alt": "Still from the video tour: abandoned and run down house in a beautiful meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v5291-3": {
+   "type": "image",
+   "file": "v5291-3.jpg",
+   "alt": "Still from the video tour: abandoned and run down house in a beautiful meadow",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v41397": {
+   "type": "video",
+   "file": "v41397.mp4",
+   "alt": "Video tour clip: farm fields in an aerial view on a cloudy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/farm-fields-in-an-aerial-view-on-a-cloudy-day-41397/"
+  },
+  "v41397-1": {
+   "type": "image",
+   "file": "v41397-1.jpg",
+   "alt": "Still from the video tour: farm fields in an aerial view on a cloudy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v41397-2": {
+   "type": "image",
+   "file": "v41397-2.jpg",
+   "alt": "Still from the video tour: farm fields in an aerial view on a cloudy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v41397-3": {
+   "type": "image",
+   "file": "v41397-3.jpg",
+   "alt": "Still from the video tour: farm fields in an aerial view on a cloudy day",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v9600": {
+   "type": "video",
+   "file": "v9600.mp4",
+   "alt": "Video tour clip: aerial view of the nile river in the countryside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/aerial-view-of-the-nile-river-in-the-countryside-9600/"
+  },
+  "v9600-1": {
+   "type": "image",
+   "file": "v9600-1.jpg",
+   "alt": "Still from the video tour: aerial view of the nile river in the countryside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v9600-2": {
+   "type": "image",
+   "file": "v9600-2.jpg",
+   "alt": "Still from the video tour: aerial view of the nile river in the countryside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v9600-3": {
+   "type": "image",
+   "file": "v9600-3.jpg",
+   "alt": "Still from the video tour: aerial view of the nile river in the countryside",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v44923": {
+   "type": "video",
+   "file": "v44923.mp4",
+   "alt": "Video tour clip: cows grazing slowly on a grassy paddock",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/cows-grazing-slowly-on-a-grassy-paddock-44923/"
+  },
+  "v44923-1": {
+   "type": "image",
+   "file": "v44923-1.jpg",
+   "alt": "Still from the video tour: cows grazing slowly on a grassy paddock",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v44923-2": {
+   "type": "image",
+   "file": "v44923-2.jpg",
+   "alt": "Still from the video tour: cows grazing slowly on a grassy paddock",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v44923-3": {
+   "type": "image",
+   "file": "v44923-3.jpg",
+   "alt": "Still from the video tour: cows grazing slowly on a grassy paddock",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v22431": {
+   "type": "video",
+   "file": "v22431.mp4",
+   "alt": "Video tour clip: small rural road between fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/small-rural-road-between-fields-22431/"
+  },
+  "v22431-1": {
+   "type": "image",
+   "file": "v22431-1.jpg",
+   "alt": "Still from the video tour: small rural road between fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v22431-2": {
+   "type": "image",
+   "file": "v22431-2.jpg",
+   "alt": "Still from the video tour: small rural road between fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v22431-3": {
+   "type": "image",
+   "file": "v22431-3.jpg",
+   "alt": "Still from the video tour: small rural road between fields",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21577": {
+   "type": "video",
+   "file": "v21577.mp4",
+   "alt": "Video tour clip: landscape of a large open field on a sunny afternoon",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/landscape-of-a-large-open-field-on-a-sunny-afternoon-21577/"
+  },
+  "v21577-1": {
+   "type": "image",
+   "file": "v21577-1.jpg",
+   "alt": "Still from the video tour: landscape of a large open field on a sunny afternoon",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21577-2": {
+   "type": "image",
+   "file": "v21577-2.jpg",
+   "alt": "Still from the video tour: landscape of a large open field on a sunny afternoon",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21577-3": {
+   "type": "image",
+   "file": "v21577-3.jpg",
+   "alt": "Still from the video tour: landscape of a large open field on a sunny afternoon",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35107": {
+   "type": "video",
+   "file": "v35107.mp4",
+   "alt": "Video tour clip: lake near a city aerial view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/lake-near-a-city-aerial-view-35107/"
+  },
+  "v35107-1": {
+   "type": "image",
+   "file": "v35107-1.jpg",
+   "alt": "Still from the video tour: lake near a city aerial view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35107-2": {
+   "type": "image",
+   "file": "v35107-2.jpg",
+   "alt": "Still from the video tour: lake near a city aerial view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v35107-3": {
+   "type": "image",
+   "file": "v35107-3.jpg",
+   "alt": "Still from the video tour: lake near a city aerial view",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v10990": {
+   "type": "video",
+   "file": "v10990.mp4",
+   "alt": "Video tour clip: waterfall in the middle of the jungle in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/waterfall-in-the-middle-of-the-jungle-in-africa-10990/"
+  },
+  "v10990-1": {
+   "type": "image",
+   "file": "v10990-1.jpg",
+   "alt": "Still from the video tour: waterfall in the middle of the jungle in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v10990-2": {
+   "type": "image",
+   "file": "v10990-2.jpg",
+   "alt": "Still from the video tour: waterfall in the middle of the jungle in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v10990-3": {
+   "type": "image",
+   "file": "v10990-3.jpg",
+   "alt": "Still from the video tour: waterfall in the middle of the jungle in africa",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c182": {
+   "type": "image",
+   "file": "c182.jpg",
+   "alt": "Illustrative Uganda photograph: Resort Lake Bunyoni (8409882445). Not the exact listing.",
+   "credit": "Resort Lake Bunyoni (8409882445) — SuSanA Secretariat, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); source: https://commons.wikimedia.org/wiki/File:Resort_Lake_Bunyoni_(8409882445).jpg"
+  },
+  "c183": {
+   "type": "image",
+   "file": "c183.jpg",
+   "alt": "Illustrative Uganda photograph: Resort Lake Bunyoni (8410978388). Not the exact listing.",
+   "credit": "Resort Lake Bunyoni (8410978388) — SuSanA Secretariat, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); source: https://commons.wikimedia.org/wiki/File:Resort_Lake_Bunyoni_(8410978388).jpg"
+  },
+  "v49334": {
+   "type": "video",
+   "file": "v49334.mp4",
+   "alt": "Video tour clip: drone flight above a jungle river",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/drone-flight-above-a-jungle-river-49334/"
+  },
+  "v49334-1": {
+   "type": "image",
+   "file": "v49334-1.jpg",
+   "alt": "Still from the video tour: drone flight above a jungle river",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v49334-2": {
+   "type": "image",
+   "file": "v49334-2.jpg",
+   "alt": "Still from the video tour: drone flight above a jungle river",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v49334-3": {
+   "type": "image",
+   "file": "v49334-3.jpg",
+   "alt": "Still from the video tour: drone flight above a jungle river",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4046": {
+   "type": "video",
+   "file": "v4046.mp4",
+   "alt": "Video tour clip: white luxury boutique hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/white-luxury-boutique-hotel-room-4046/"
+  },
+  "v4046-1": {
+   "type": "image",
+   "file": "v4046-1.jpg",
+   "alt": "Still from the video tour: white luxury boutique hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4046-2": {
+   "type": "image",
+   "file": "v4046-2.jpg",
+   "alt": "Still from the video tour: white luxury boutique hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4046-3": {
+   "type": "image",
+   "file": "v4046-3.jpg",
+   "alt": "Still from the video tour: white luxury boutique hotel room",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4488": {
+   "type": "video",
+   "file": "v4488.mp4",
+   "alt": "Video tour clip: hotel room with modern minimalist style",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/hotel-room-with-modern-minimalist-style-4488/"
+  },
+  "v4488-1": {
+   "type": "image",
+   "file": "v4488-1.jpg",
+   "alt": "Still from the video tour: hotel room with modern minimalist style",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4488-2": {
+   "type": "image",
+   "file": "v4488-2.jpg",
+   "alt": "Still from the video tour: hotel room with modern minimalist style",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4488-3": {
+   "type": "image",
+   "file": "v4488-3.jpg",
+   "alt": "Still from the video tour: hotel room with modern minimalist style",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21817": {
+   "type": "video",
+   "file": "v21817.mp4",
+   "alt": "Video tour clip: opening a hotel room door",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/opening-a-hotel-room-door-21817/"
+  },
+  "v21817-1": {
+   "type": "image",
+   "file": "v21817-1.jpg",
+   "alt": "Still from the video tour: opening a hotel room door",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21817-2": {
+   "type": "image",
+   "file": "v21817-2.jpg",
+   "alt": "Still from the video tour: opening a hotel room door",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21817-3": {
+   "type": "image",
+   "file": "v21817-3.jpg",
+   "alt": "Still from the video tour: opening a hotel room door",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c134": {
+   "type": "image",
+   "file": "c134.jpg",
+   "alt": "Illustrative Uganda photograph: Purpose Uganda. Not the exact listing.",
+   "credit": "Purpose Uganda — Rappare, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Purpose_Uganda.JPG"
+  },
+  "v914": {
+   "type": "video",
+   "file": "v914.mp4",
+   "alt": "Video tour clip: open office space",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/open-office-space-914/"
+  },
+  "v914-1": {
+   "type": "image",
+   "file": "v914-1.jpg",
+   "alt": "Still from the video tour: open office space",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v914-2": {
+   "type": "image",
+   "file": "v914-2.jpg",
+   "alt": "Still from the video tour: open office space",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v914-3": {
+   "type": "image",
+   "file": "v914-3.jpg",
+   "alt": "Still from the video tour: open office space",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c173": {
+   "type": "image",
+   "file": "c173.jpg",
+   "alt": "Illustrative Uganda photograph: Hotel B Plus in Mbarara. Not the exact listing.",
+   "credit": "Hotel B Plus in Mbarara — B722N, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:Hotel_B_Plus_in_Mbarara.jpg"
+  },
+  "v21946": {
+   "type": "video",
+   "file": "v21946.mp4",
+   "alt": "Video tour clip: industrial warehouse facility",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/industrial-warehouse-facility-21946/"
+  },
+  "v21946-1": {
+   "type": "image",
+   "file": "v21946-1.jpg",
+   "alt": "Still from the video tour: industrial warehouse facility",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21946-2": {
+   "type": "image",
+   "file": "v21946-2.jpg",
+   "alt": "Still from the video tour: industrial warehouse facility",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v21946-3": {
+   "type": "image",
+   "file": "v21946-3.jpg",
+   "alt": "Still from the video tour: industrial warehouse facility",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c140": {
+   "type": "image",
+   "file": "c140.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala 26.08.2009 12-50-32. Not the exact listing.",
+   "credit": "Kampala 26.08.2009 12-50-32 — Simisa (talk · contribs), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Kampala_26.08.2009_12-50-32.jpg"
+  },
+  "c147": {
+   "type": "image",
+   "file": "c147.jpg",
+   "alt": "Illustrative Uganda photograph: Simple shops in Kampala (6901414919). Not the exact listing.",
+   "credit": "Simple shops in Kampala (6901414919) — SuSanA Secretariat, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); source: https://commons.wikimedia.org/wiki/File:Simple_shops_in_Kampala_(6901414919).jpg"
+  },
+  "v29050": {
+   "type": "video",
+   "file": "v29050.mp4",
+   "alt": "Video tour clip: empty restaurant with nice lighting",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/empty-restaurant-with-nice-lighting-29050/"
+  },
+  "v29050-1": {
+   "type": "image",
+   "file": "v29050-1.jpg",
+   "alt": "Still from the video tour: empty restaurant with nice lighting",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v29050-2": {
+   "type": "image",
+   "file": "v29050-2.jpg",
+   "alt": "Still from the video tour: empty restaurant with nice lighting",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v29050-3": {
+   "type": "image",
+   "file": "v29050-3.jpg",
+   "alt": "Still from the video tour: empty restaurant with nice lighting",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c056": {
+   "type": "image",
+   "file": "c056.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala - Flickr - Dave Proffer (3). Not the exact listing.",
+   "credit": "Kampala - Flickr - Dave Proffer (3) — Dave Proffer, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); source: https://commons.wikimedia.org/wiki/File:Kampala_-_Flickr_-_Dave_Proffer_(3).jpg"
+  },
+  "v4350": {
+   "type": "video",
+   "file": "v4350.mp4",
+   "alt": "Video tour clip: urban coffee shop",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/urban-coffee-shop-4350/"
+  },
+  "v4350-1": {
+   "type": "image",
+   "file": "v4350-1.jpg",
+   "alt": "Still from the video tour: urban coffee shop",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4350-2": {
+   "type": "image",
+   "file": "v4350-2.jpg",
+   "alt": "Still from the video tour: urban coffee shop",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v4350-3": {
+   "type": "image",
+   "file": "v4350-3.jpg",
+   "alt": "Still from the video tour: urban coffee shop",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c061": {
+   "type": "image",
+   "file": "c061.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala 2009-08-27 10-57-03. Not the exact listing.",
+   "credit": "Kampala 2009-08-27 10-57-03 — Simisa (talk · contribs), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); source: https://commons.wikimedia.org/wiki/File:Kampala_2009-08-27_10-57-03.JPG"
+  },
+  "v992": {
+   "type": "video",
+   "file": "v992.mp4",
+   "alt": "Video tour clip: market shoppers",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property.",
+   "source": "https://mixkit.co/free-stock-video/market-shoppers-992/"
+  },
+  "v992-1": {
+   "type": "image",
+   "file": "v992-1.jpg",
+   "alt": "Still from the video tour: market shoppers",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v992-2": {
+   "type": "image",
+   "file": "v992-2.jpg",
+   "alt": "Still from the video tour: market shoppers",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "v992-3": {
+   "type": "image",
+   "file": "v992-3.jpg",
+   "alt": "Still from the video tour: market shoppers",
+   "credit": "Illustrative stock video from Mixkit (Mixkit Free License); not filmed at this exact property."
+  },
+  "c055": {
+   "type": "image",
+   "file": "c055.jpg",
+   "alt": "Illustrative Uganda photograph: Kampala - Flickr - Dave Proffer (15). Not the exact listing.",
+   "credit": "Kampala - Flickr - Dave Proffer (15) — Dave Proffer, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); source: https://commons.wikimedia.org/wiki/File:Kampala_-_Flickr_-_Dave_Proffer_(15).jpg"
+  },
+  "c074": {
+   "type": "image",
+   "file": "c074.jpg",
+   "alt": "Illustrative Uganda photograph: A Slum View In Naguru Homeland 03. Not the exact listing.",
+   "credit": "A Slum View In Naguru Homeland 03 — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_Slum_View_In_Naguru_Homeland_03.jpg"
+  },
+  "c081": {
+   "type": "image",
+   "file": "c081.jpg",
+   "alt": "Illustrative Uganda photograph: A Slum View In Naguru Homeland 10. Not the exact listing.",
+   "credit": "A Slum View In Naguru Homeland 10 — Matovu Trevor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); source: https://commons.wikimedia.org/wiki/File:A_Slum_View_In_Naguru_Homeland_10.jpg"
+  }
+ },
+ "enrich": [
+  {
+   "video": "v3891",
+   "photo": "c029",
+   "slug": "uganda-showcase-self-contained-room-in-kisaasi",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.60283,
+     0.37637
+    ]
+   }
+  },
+  {
+   "video": "v10342",
+   "photo": "c030",
+   "slug": "uganda-showcase-self-contained-room-in-nansana",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.52734,
+     0.36298
+    ]
+   }
+  },
+  {
+   "video": "v3977",
+   "photo": "c039",
+   "slug": "uganda-showcase-self-contained-room-in-bweyogerere",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.66031,
+     0.36361
+    ]
+   }
+  },
+  {
+   "video": "v3978",
+   "photo": "c044",
+   "slug": "uganda-showcase-modest-one-bedroom-unit-in-kajjansi",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.54049,
+     0.20781
+    ]
+   }
+  },
+  {
+   "video": "v2846",
+   "photo": "c059",
+   "slug": "uganda-showcase-one-bedroom-compound-unit-in-makindye",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.58411,
+     0.27978
+    ]
+   }
+  },
+  {
+   "video": "v3112",
+   "photo": "c072",
+   "slug": "uganda-showcase-one-bedroom-compound-unit-in-namugongo",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.6468,
+     0.38982
+    ]
+   }
+  },
+  {
+   "video": "v4029",
+   "photo": "c013",
+   "slug": "uganda-showcase-compact-one-bedroom-unit-in-bukoto",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.59807,
+     0.34815
+    ]
+   }
+  },
+  {
+   "video": "v22255",
+   "photo": "c084",
+   "slug": "uganda-showcase-one-bedroom-courtyard-unit-in-kiwatule",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61705,
+     0.36903
+    ]
+   }
+  },
+  {
+   "video": "v3111",
+   "photo": "c032",
+   "slug": "uganda-showcase-two-bedroom-apartment-in-ntinda",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61543,
+     0.3538
+    ]
+   }
+  },
+  {
+   "video": "v4198",
+   "photo": "c019",
+   "slug": "uganda-showcase-one-bedroom-apartment-in-kiwatule",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.62844,
+     0.37229
+    ]
+   }
+  },
+  {
+   "video": "v254",
+   "photo": "c105",
+   "slug": "uganda-showcase-two-bedroom-apartment-in-kyanja",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.59819,
+     0.39341
+    ]
+   }
+  },
+  {
+   "video": "v3094",
+   "photo": "c034",
+   "slug": "uganda-showcase-two-bedroom-apartment-in-najjera",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.63611,
+     0.38165
+    ]
+   }
+  },
+  {
+   "video": "v4047",
+   "photo": "c033",
+   "slug": "uganda-showcase-two-bedroom-apartment-in-naalya",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.64779,
+     0.37336
+    ]
+   }
+  },
+  {
+   "video": "v34613",
+   "photo": "c110",
+   "slug": "uganda-showcase-one-bedroom-apartment-in-bukoto",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.60149,
+     0.35457
+    ]
+   }
+  },
+  {
+   "video": "v4196",
+   "photo": "c127",
+   "slug": "uganda-showcase-three-bedroom-apartment-in-bugolobi",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61541,
+     0.31779
+    ]
+   }
+  },
+  {
+   "video": "v4030",
+   "photo": "c104",
+   "slug": "uganda-showcase-three-bedroom-apartment-in-muyenga",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61024,
+     0.29661
+    ]
+   }
+  },
+  {
+   "video": "v3114",
+   "photo": "c063",
+   "slug": "uganda-showcase-two-bedroom-apartment-in-bunga",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61475,
+     0.26481
+    ]
+   }
+  },
+  {
+   "video": "v32412",
+   "photo": "c076",
+   "slug": "uganda-showcase-one-bedroom-apartment-in-makindye",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.58451,
+     0.27895
+    ]
+   }
+  },
+  {
+   "video": "v2716",
+   "photo": "c005",
+   "slug": "uganda-showcase-family-bungalow-in-kira",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.63708,
+     0.39163
+    ]
+   }
+  },
+  {
+   "video": "v4621",
+   "photo": "c027",
+   "slug": "uganda-showcase-family-bungalow-in-namugongo",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.644,
+     0.38582
+    ]
+   }
+  },
+  {
+   "video": "v31648",
+   "photo": "c031",
+   "slug": "uganda-showcase-family-bungalow-in-bweyogerere",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.65722,
+     0.35736
+    ]
+   }
+  },
+  {
+   "video": "v15318",
+   "photo": "c058",
+   "slug": "uganda-showcase-family-bungalow-in-kitende",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.54231,
+     0.20449
+    ]
+   }
+  },
+  {
+   "video": "v6837",
+   "photo": "c175",
+   "slug": "uganda-showcase-family-bungalow-in-lubowa",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.56637,
+     0.24078
+    ]
+   }
+  },
+  {
+   "video": "v2120",
+   "photo": "c120",
+   "slug": "uganda-showcase-family-bungalow-in-kasangati",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.59703,
+     0.43817
+    ]
+   }
+  },
+  {
+   "video": "v15064",
+   "photo": "c037",
+   "slug": "uganda-showcase-two-bedroom-bungalow-in-nansana",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.52837,
+     0.35947
+    ]
+   }
+  },
+  {
+   "video": "v13106",
+   "photo": "c095",
+   "slug": "uganda-showcase-three-bedroom-family-bungalow-in-kira",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.64319,
+     0.40292
+    ]
+   }
+  },
+  {
+   "video": "v21812",
+   "photo": "c019",
+   "slug": "uganda-showcase-two-bedroom-apartment-for-sale-in-naalya",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.64259,
+     0.36981
+    ]
+   }
+  },
+  {
+   "video": "v35798",
+   "photo": "c107",
+   "slug": "uganda-showcase-four-bedroom-family-home-in-kyanja",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.59303,
+     0.38723
+    ]
+   }
+  },
+  {
+   "video": "v4045",
+   "photo": "c121",
+   "slug": "uganda-showcase-family-home-with-garden-in-lubowa",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.56311,
+     0.24218
+    ]
+   }
+  },
+  {
+   "video": "v4434",
+   "photo": "c181",
+   "slug": "uganda-showcase-five-bedroom-hillside-home-in-muyenga",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61895,
+     0.29094
+    ]
+   }
+  },
+  {
+   "video": "v5565",
+   "photo": "c015",
+   "slug": "uganda-showcase-50x100-residential-plot-in-bujjuko",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.43428,
+     0.33541
+    ]
+   }
+  },
+  {
+   "video": "v3874",
+   "photo": "c004",
+   "slug": "uganda-showcase-50x100-plot-in-namayumba",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.38034,
+     0.51576
+    ]
+   }
+  },
+  {
+   "video": "v3971",
+   "photo": "c110",
+   "slug": "uganda-showcase-100x100-residential-plot-in-kira",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.63952,
+     0.39132
+    ]
+   }
+  },
+  {
+   "video": "v11908",
+   "photo": "c003",
+   "slug": "uganda-showcase-25-decimal-development-plot-in-sonde",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.72034,
+     0.35574
+    ]
+   }
+  },
+  {
+   "video": "v25480",
+   "photo": "c026",
+   "slug": "uganda-showcase-mixed-use-plot-in-mukono-town",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.75936,
+     0.35535
+    ]
+   }
+  },
+  {
+   "video": "v3874",
+   "photo": "c008",
+   "slug": "uganda-showcase-one-acre-land-parcel-near-wakiso-town",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.45613,
+     0.3964
+    ]
+   }
+  },
+  {
+   "video": "v4998",
+   "photo": "c106",
+   "slug": "uganda-showcase-20-decimal-residential-land-in-entebbe",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.459,
+     0.05426
+    ]
+   }
+  },
+  {
+   "video": "v2120",
+   "photo": "c024",
+   "slug": "uganda-showcase-half-acre-residential-land-in-garuga",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.52539,
+     0.13335
+    ]
+   }
+  },
+  {
+   "video": "v35382",
+   "photo": "c062",
+   "slug": "uganda-showcase-small-shop-space-in-nansana",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.52796,
+     0.36068
+    ]
+   }
+  },
+  {
+   "video": "v3146",
+   "photo": "c172",
+   "slug": "uganda-showcase-office-space-in-ntinda",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.62074,
+     0.35882
+    ]
+   }
+  },
+  {
+   "video": "v40634",
+   "photo": "c178",
+   "slug": "uganda-showcase-roadside-commercial-building-in-mukono",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.75923,
+     0.35667
+    ]
+   }
+  },
+  {
+   "video": "v21949",
+   "photo": "c160",
+   "slug": "uganda-showcase-warehouse-workspace-in-bweyogerere",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.66582,
+     0.36188
+    ]
+   }
+  },
+  {
+   "video": "v4019",
+   "photo": "c130",
+   "slug": "uganda-showcase-furnished-studio-in-kisubi",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.52772,
+     0.12521
+    ]
+   }
+  },
+  {
+   "video": "v27662",
+   "photo": "c032",
+   "slug": "uganda-showcase-serviced-one-bedroom-apartment-in-ntinda",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61527,
+     0.34735
+    ]
+   }
+  },
+  {
+   "video": "v4641",
+   "photo": "c127",
+   "slug": "uganda-showcase-furnished-two-bedroom-apartment-in-muyenga",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.60934,
+     0.29235
+    ]
+   }
+  },
+  {
+   "video": "v29526",
+   "photo": "c034",
+   "slug": "uganda-showcase-serviced-apartment-in-bugolobi",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.61381,
+     0.32131
+    ]
+   }
+  },
+  {
+   "video": "v6773",
+   "photo": "c171",
+   "slug": "uganda-showcase-hotel-room-offering-in-kampala",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.59348,
+     0.28237
+    ]
+   }
+  },
+  {
+   "video": "v4197",
+   "photo": "c131",
+   "slug": "uganda-showcase-guest-house-room-in-katabi",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     32.49024,
+     0.09286
+    ]
+   }
+  },
+  {
+   "video": "v2716",
+   "photo": "c174",
+   "slug": "uganda-showcase-three-bedroom-bungalow-in-fort-portal",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     30.28046,
+     0.66938
+    ]
+   }
+  },
+  {
+   "video": "v24945",
+   "photo": "c180",
+   "slug": "uganda-showcase-family-bungalow-for-sale-in-mbarara",
+   "coordinates": {
+    "type": "Point",
+    "coordinates": [
+     30.65165,
+     -0.61028
+    ]
+   }
+  }
+ ],
+ "listings": [
+  {
+   "slug": "showcase-three-bedroom-penthouse-with-city-views-in-kololo",
+   "title": "Three-bedroom penthouse with city views in Kololo",
+   "purpose": "rent",
+   "type": "apartment",
+   "price": {
+    "amount": 3500,
+    "currency": "USD",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kololo",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.59369,
+      0.32841
+     ]
+    }
+   },
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "size": 240,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Rooftop terrace",
+    "Backup generator",
+    "Lift",
+    "24-hour security",
+    "Two parking slots",
+    "Borehole water"
+   ],
+   "paragraphs": [
+    "Top-floor living on Kololo hill: an open-plan lounge that runs onto a wraparound terrace, three en-suite bedrooms and a separate guest washroom. Evenings here are the selling point; the terrace looks over Nakasero and the city lights.",
+    "Service charge is included in the rent. The building has a lift, a standby generator and a borehole, so water and power cuts are rarely felt. One month deposit plus three months upfront is standard for this block."
+   ],
+   "mediaIds": [
+    "v4183",
+    "c033",
+    "v4183-1",
+    "v4183-2",
+    "v4183-3"
+   ],
+   "featured": true,
+   "verified": true,
+   "daysAgo": 2
+  },
+  {
+   "slug": "showcase-furnished-two-bedroom-apartment-in-naguru",
+   "title": "Furnished two-bedroom apartment in Naguru",
+   "purpose": "rent",
+   "type": "apartment",
+   "price": {
+    "amount": 4500000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Naguru",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.61011,
+      0.33687
+     ]
+    }
+   },
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "size": 120,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Fully furnished",
+    "Gym",
+    "Swimming pool",
+    "Fibre internet",
+    "Generator",
+    "Gated compound"
+   ],
+   "paragraphs": [
+    "A warm, fully furnished two-bedroom in a quiet Naguru compound. Wooden finishes throughout, a proper dining area and a kitchen that is equipped down to the cutlery.",
+    "Residents share a pool and a small gym. Fibre internet is already connected; tenants pay their own Yaka power. Suitable for a couple or a small family relocating to Kampala."
+   ],
+   "mediaIds": [
+    "v3090",
+    "c032",
+    "v3090-1",
+    "v3090-2",
+    "v3090-3"
+   ],
+   "featured": true,
+   "verified": false,
+   "daysAgo": 5
+  },
+  {
+   "slug": "showcase-furnished-one-bedroom-apartment-in-bugolobi",
+   "title": "Furnished one-bedroom apartment in Bugolobi",
+   "purpose": "rent",
+   "type": "apartment",
+   "price": {
+    "amount": 2200000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Bugolobi",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.61713,
+      0.31739
+     ]
+    }
+   },
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "size": 65,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Furnished",
+    "Balcony",
+    "Secure parking",
+    "Water tank",
+    "CCTV"
+   ],
+   "paragraphs": [
+    "Calm, light-filled one-bedroom a short drive from Bugolobi market and the Village Mall. Grey and white interior, sofa set, a queen bed and a balcony that gets the morning sun.",
+    "There is one parking slot per unit. The landlord asks for two months upfront and one month deposit. Water pressure is good thanks to a reserve tank."
+   ],
+   "mediaIds": [
+    "v3110",
+    "c034",
+    "v3110-1",
+    "v3110-2",
+    "v3110-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 9
+  },
+  {
+   "slug": "showcase-studio-apartment-off-ntinda-kisaasi-road",
+   "title": "Studio apartment off Ntinda–Kisaasi road",
+   "purpose": "rent",
+   "type": "apartment",
+   "price": {
+    "amount": 900000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Ntinda",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.6117,
+      0.35309
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "size": 38,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Prepaid meter",
+    "Parking",
+    "Security guard",
+    "Tiled floors"
+   ],
+   "paragraphs": [
+    "Compact studio with a kitchenette, wardrobe space and a private shower room. Ideal for a young professional who wants to be close to Ntinda trading centre without paying Ntinda prices.",
+    "Honest note: the access road floods briefly during heavy April rains. Rent is paid quarterly."
+   ],
+   "mediaIds": [
+    "v3091",
+    "c013",
+    "v3091-1",
+    "v3091-2",
+    "v3091-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 1
+  },
+  {
+   "slug": "showcase-three-bedroom-townhouse-in-a-gated-estate-kyanja",
+   "title": "Three-bedroom townhouse in a gated estate, Kyanja",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 2500000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kyanja",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.59245,
+      0.3912
+     ]
+    }
+   },
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "size": 160,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Gated estate",
+    "Two parking slots",
+    "Small garden",
+    "Servant quarter",
+    "Water tank"
+   ],
+   "paragraphs": [
+    "One of eight townhouses in a tidy Kyanja estate. Ground floor lounge and kitchen, three bedrooms upstairs with the master en suite, and a small garden at the back.",
+    "Garbage collection and security are shared costs of about UGX 50,000 a month. Close to Kyanja Ring Road and the new supermarkets."
+   ],
+   "mediaIds": [
+    "v24945",
+    "c037",
+    "v24945-1",
+    "v24945-2",
+    "v24945-3"
+   ],
+   "featured": false,
+   "verified": true,
+   "daysAgo": 4
+  },
+  {
+   "slug": "showcase-four-bedroom-house-with-pool-on-muyenga-hill",
+   "title": "Four-bedroom house with pool on Muyenga hill",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 4000,
+    "currency": "USD",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Muyenga",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.60984,
+      0.29009
+     ]
+    }
+   },
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "size": 420,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Swimming pool",
+    "Landscaped garden",
+    "Staff quarters",
+    "Generator",
+    "Lake views",
+    "Electric fence"
+   ],
+   "paragraphs": [
+    "Spacious family home on a large Muyenga plot with a private pool, mature garden and glimpses of Lake Victoria from the upper floor.",
+    "Four bedrooms, all en suite, plus a study and two-room staff quarters. Pool and garden maintenance are included in the rent. Popular with embassy and NGO tenants."
+   ],
+   "mediaIds": [
+    "v47286",
+    "c181",
+    "v47286-1",
+    "v47286-2",
+    "v47286-3"
+   ],
+   "featured": true,
+   "verified": true,
+   "daysAgo": 3
+  },
+  {
+   "slug": "showcase-three-bedroom-house-near-the-lake-in-entebbe",
+   "title": "Three-bedroom house near the lake in Entebbe",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 3500000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Entebbe",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.46209,
+      0.05492
+     ]
+    }
+   },
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "size": 200,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Lake views",
+    "Garden",
+    "Parking",
+    "Security",
+    "Fruit trees"
+   ],
+   "paragraphs": [
+    "A relaxed three-bedroom home ten minutes from the airport, with a garden, mango trees and a view toward the lake from the veranda.",
+    "Good for airline and aviation staff. The neighbourhood is very quiet at night; the only drawback is the occasional low-flying aircraft noise."
+   ],
+   "mediaIds": [
+    "v4998",
+    "c117",
+    "v4998-1",
+    "v4998-2",
+    "v4998-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 6
+  },
+  {
+   "slug": "showcase-three-bedroom-bungalow-in-naalya-estate",
+   "title": "Three-bedroom bungalow in Naalya estate",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 1600000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Naalya",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.63849,
+      0.36668
+     ]
+    }
+   },
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "size": 150,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Gated compound",
+    "Parking",
+    "Water tank",
+    "Tiled throughout"
+   ],
+   "paragraphs": [
+    "Well-kept bungalow in the established Naalya estate. Three bedrooms, a big sitting room and a fenced compound with parking for two cars.",
+    "Ten minutes to Quality Shopping Village. The tenant handles water and power bills; the landlord fixes structural issues within a week."
+   ],
+   "mediaIds": [
+    "v3420",
+    "c120",
+    "v3420-1",
+    "v3420-2",
+    "v3420-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 11
+  },
+  {
+   "slug": "showcase-two-bedroom-apartment-near-kisaasi-roundabout",
+   "title": "Two-bedroom apartment near Kisaasi roundabout",
+   "purpose": "rent",
+   "type": "apartment",
+   "price": {
+    "amount": 1000000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kisaasi",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.60053,
+      0.37737
+     ]
+    }
+   },
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "size": 75,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Parking",
+    "Shared garden",
+    "Prepaid meter",
+    "Security"
+   ],
+   "paragraphs": [
+    "Ground-floor two-bedroom in a block of twelve, set around a shared garden. Good natural light and a separate kitchen.",
+    "Busy area with taxis at the gate. Some street noise in the evenings. Three months upfront."
+   ],
+   "mediaIds": [
+    "v25991",
+    "c019",
+    "v25991-1",
+    "v25991-2",
+    "v25991-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 2
+  },
+  {
+   "slug": "showcase-four-bedroom-hillside-home-in-mutungo",
+   "title": "Four-bedroom hillside home in Mutungo",
+   "purpose": "sale",
+   "type": "house",
+   "price": {
+    "amount": 900000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Mutungo",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.64093,
+      0.30876
+     ]
+    }
+   },
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "size": 380,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Lake views",
+    "Land title",
+    "Boys quarters",
+    "Parking for four",
+    "Garden"
+   ],
+   "paragraphs": [
+    "Mutungo hill home on 25 decimals with views across Lake Victoria and Port Bell. Four bedrooms, double lounge, family room upstairs and a detached boys quarter.",
+    "Private mailo title, ready for transfer. The access road is steep murram for the last 300 metres."
+   ],
+   "mediaIds": [
+    "v42337",
+    "c107",
+    "v42337-1",
+    "v42337-2",
+    "v42337-3"
+   ],
+   "featured": true,
+   "verified": false,
+   "daysAgo": 8
+  },
+  {
+   "slug": "showcase-gated-three-bedroom-townhouse-in-buziga",
+   "title": "Gated three-bedroom townhouse in Buziga",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 2500,
+    "currency": "USD",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Buziga",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.62572,
+      0.25956
+     ]
+    }
+   },
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "size": 210,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Automatic gate",
+    "Swimming pool (shared)",
+    "Generator",
+    "Fibre internet",
+    "24-hour security"
+   ],
+   "paragraphs": [
+    "Modern townhouse in a gated community of six homes with a shared pool. Open kitchen, three en-suite bedrooms and a covered terrace.",
+    "Security and generator fuel are included. Five minutes to Munyonyo and the Speke Resort area."
+   ],
+   "mediaIds": [
+    "v27773",
+    "c115",
+    "v27773-1",
+    "v27773-2",
+    "v27773-3"
+   ],
+   "featured": false,
+   "verified": true,
+   "daysAgo": 12
+  },
+  {
+   "slug": "showcase-two-bedroom-apartment-with-modern-kitchen-in-bukoto",
+   "title": "Two-bedroom apartment with modern kitchen in Bukoto",
+   "purpose": "rent",
+   "type": "apartment",
+   "price": {
+    "amount": 2000000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Bukoto",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.6013,
+      0.34848
+     ]
+    }
+   },
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "size": 95,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Fitted kitchen",
+    "Balcony",
+    "Lift",
+    "Generator",
+    "Parking"
+   ],
+   "paragraphs": [
+    "Newly finished two-bedroom with a fitted kitchen, island counter and built-in oven. Both bedrooms have wardrobes; the master is en suite.",
+    "Close to Kisementi and Acacia Mall. First tenants; the developer is still finishing the rooftop area."
+   ],
+   "mediaIds": [
+    "v43033",
+    "c038",
+    "v43033-1",
+    "v43033-2",
+    "v43033-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 1
+  },
+  {
+   "slug": "showcase-three-bedroom-older-house-with-character-in-mengo",
+   "title": "Three-bedroom older house with character in Mengo",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 3000000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Mengo",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.56073,
+      0.29641
+     ]
+    }
+   },
+   "bedrooms": 3,
+   "bathrooms": 2,
+   "size": 230,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Large compound",
+    "Mature trees",
+    "Parking",
+    "Veranda"
+   ],
+   "paragraphs": [
+    "Older family house close to the Kabaka’s Lubiri, with high ceilings, a deep veranda and a compound full of trees.",
+    "Character over polish: the kitchen and bathrooms are dated and the plumbing needs regular attention. The landlord will negotiate on rent for a long lease."
+   ],
+   "mediaIds": [
+    "v21812",
+    "c047",
+    "v21812-1",
+    "v21812-2",
+    "v21812-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 14
+  },
+  {
+   "slug": "showcase-shared-student-hostel-room-near-makerere",
+   "title": "Shared student hostel room near Makerere",
+   "purpose": "rent",
+   "type": "other",
+   "price": {
+    "amount": 400000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Wandegeya",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.5697,
+      0.33679
+     ]
+    }
+   },
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "size": 14,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Two beds per room",
+    "Study desks",
+    "Wi-Fi",
+    "Security",
+    "Walking distance to campus"
+   ],
+   "paragraphs": [
+    "Clean double room in a student hostel five minutes’ walk from Makerere University’s main gate. Two beds, study desks and a shared washroom per floor.",
+    "Priced per student per month, payable per semester. Wi-Fi is included; power is shared through a common meter."
+   ],
+   "mediaIds": [
+    "v3109",
+    "c135",
+    "v3109-1",
+    "v3109-2",
+    "v3109-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 3
+  },
+  {
+   "slug": "showcase-five-bedroom-mansion-in-lubowa-estate",
+   "title": "Five-bedroom mansion in Lubowa estate",
+   "purpose": "sale",
+   "type": "house",
+   "price": {
+    "amount": 2800000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Lubowa",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.56117,
+      0.24598
+     ]
+    }
+   },
+   "bedrooms": 5,
+   "bathrooms": 6,
+   "size": 650,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Chandeliers",
+    "Swimming pool",
+    "Cinema room",
+    "Land title",
+    "Staff quarters",
+    "Solar backup"
+   ],
+   "paragraphs": [
+    "A statement home in Lubowa: double-volume entrance with crystal chandeliers, five en-suite bedrooms, a home cinema and a pool deck.",
+    "Sits on half an acre with a freehold title. Viewing by appointment only, with proof of funds."
+   ],
+   "mediaIds": [
+    "v26757",
+    "c121",
+    "v26757-1",
+    "v26757-2",
+    "v26757-3"
+   ],
+   "featured": true,
+   "verified": true,
+   "daysAgo": 10
+  },
+  {
+   "slug": "showcase-four-bedroom-family-home-in-kira",
+   "title": "Four-bedroom family home in Kira",
+   "purpose": "sale",
+   "type": "house",
+   "price": {
+    "amount": 750000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Kira",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.64067,
+      0.39547
+     ]
+    }
+   },
+   "bedrooms": 4,
+   "bathrooms": 3,
+   "size": 300,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Land title",
+    "Boys quarters",
+    "Parking",
+    "Garden",
+    "Water tank"
+   ],
+   "paragraphs": [
+    "Storeyed family home on 15 decimals in a settled part of Kira, near schools and the Kira–Kasangati road.",
+    "Four bedrooms, two lounges and a boys quarter. Title is clean; the seller is relocating and open to serious offers."
+   ],
+   "mediaIds": [
+    "v48394",
+    "c005",
+    "v48394-1",
+    "v48394-2",
+    "v48394-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 7
+  },
+  {
+   "slug": "showcase-unfinished-shell-house-for-sale-in-gayaza",
+   "title": "Unfinished shell house for sale in Gayaza",
+   "purpose": "sale",
+   "type": "house",
+   "price": {
+    "amount": 180000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Gayaza",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.61057,
+      0.45275
+     ]
+    }
+   },
+   "bedrooms": 5,
+   "bathrooms": 0,
+   "size": 280,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Land title",
+    "Roofing level reached",
+    "Corner plot"
+   ],
+   "paragraphs": [
+    "Five-bedroom shell on a corner plot, walls up to ring beam, no roof yet. Bring your own finishes and save about 40% versus buying finished.",
+    "Be aware: some blockwork has weathered and will need an engineer’s check. Title is ready; the owner is selling because the project stalled."
+   ],
+   "mediaIds": [
+    "v20874",
+    "c098",
+    "c099",
+    "c101",
+    "v20874-1",
+    "v20874-2",
+    "v20874-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 19
+  },
+  {
+   "slug": "showcase-incomplete-storeyed-house-in-mukono",
+   "title": "Incomplete storeyed house in Mukono",
+   "purpose": "sale",
+   "type": "house",
+   "price": {
+    "amount": 350000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Mukono",
+    "area": "Mukono Town",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.74972,
+      0.34947
+     ]
+    }
+   },
+   "bedrooms": 6,
+   "bathrooms": 4,
+   "size": 360,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Land title",
+    "Structure complete",
+    "Near Mukono town"
+   ],
+   "paragraphs": [
+    "Storeyed house with the structure complete and roof on, but no plaster, windows or wiring yet. Six planned bedrooms over two floors.",
+    "Five minutes from Mukono town. Expect to spend roughly UGX 150–200M to finish."
+   ],
+   "mediaIds": [
+    "v22276",
+    "c102",
+    "c110",
+    "v22276-1",
+    "v22276-2",
+    "v22276-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 21
+  },
+  {
+   "slug": "showcase-twelve-unit-apartment-block-for-sale-in-kansanga",
+   "title": "Twelve-unit apartment block for sale in Kansanga",
+   "purpose": "sale",
+   "type": "apartment",
+   "price": {
+    "amount": 2100000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kansanga",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.61016,
+      0.29413
+     ]
+    }
+   },
+   "bedrooms": 24,
+   "bathrooms": 12,
+   "size": 1400,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Fully let",
+    "Land title",
+    "Parking for 15",
+    "Generator",
+    "Water tank"
+   ],
+   "paragraphs": [
+    "An income property: twelve two-bedroom units, fully let at about UGX 1.2M each per month, close to Kansanga’s universities.",
+    "Gross yield is roughly 8% before management costs. Tenancy schedule and accounts are shared after an NDA."
+   ],
+   "mediaIds": [
+    "v32529",
+    "c105",
+    "v32529-1",
+    "v32529-2",
+    "v32529-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 15
+  },
+  {
+   "slug": "showcase-old-three-bedroom-house-needing-renovation-in-seeta",
+   "title": "Old three-bedroom house needing renovation in Seeta",
+   "purpose": "sale",
+   "type": "house",
+   "price": {
+    "amount": 220000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Mukono",
+    "area": "Seeta",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.69777,
+      0.37103
+     ]
+    }
+   },
+   "bedrooms": 3,
+   "bathrooms": 1,
+   "size": 180,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Land title",
+    "Big compound",
+    "Fruit trees"
+   ],
+   "paragraphs": [
+    "An older house on 30 decimals that needs a full renovation: roof leaks, original wiring and an outside toilet. The value is in the land and the location.",
+    "Two minutes off the Kampala–Jinja highway. Priced to sell; good for a buyer who wants to rebuild."
+   ],
+   "mediaIds": [
+    "v5291",
+    "c058",
+    "v5291-1",
+    "v5291-2",
+    "v5291-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 30
+  },
+  {
+   "slug": "showcase-one-acre-farmland-in-matugga",
+   "title": "One-acre farmland in Matugga",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 45000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Matugga",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.52944,
+      0.4676
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 1,
+   "sizeUnit": "acres",
+   "amenities": [
+    "Red soil",
+    "Road access",
+    "Water nearby",
+    "Surveyed"
+   ],
+   "paragraphs": [
+    "A fertile acre currently under bananas and maize, 2 km off the Gulu highway. Suitable for farming or a weekend home.",
+    "Surveyed with a mailo title in process; the seller provides an agreement and LC letters."
+   ],
+   "mediaIds": [
+    "v41397",
+    "c003",
+    "v41397-1",
+    "v41397-2",
+    "v41397-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 13
+  },
+  {
+   "slug": "showcase-nile-view-residential-plot-in-jinja",
+   "title": "Nile-view residential plot in Jinja",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 250000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Eastern",
+    "district": "Jinja",
+    "area": "Jinja",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      33.20753,
+      0.45039
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 0.5,
+   "sizeUnit": "acres",
+   "amenities": [
+    "River Nile views",
+    "Land title",
+    "Tarmac nearby",
+    "Power on site"
+   ],
+   "paragraphs": [
+    "Half an acre on the eastern bank with unobstructed views of the Nile. Power is at the boundary and tarmac is 400 metres away.",
+    "Ideal for a lodge or a private home. Freehold title."
+   ],
+   "mediaIds": [
+    "v9600",
+    "c106",
+    "v9600-1",
+    "v9600-2",
+    "v9600-3"
+   ],
+   "featured": true,
+   "verified": false,
+   "daysAgo": 6
+  },
+  {
+   "slug": "showcase-five-acre-farm-with-grazing-land-in-kayunga",
+   "title": "Five-acre farm with grazing land in Kayunga",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 60000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kayunga",
+    "area": "Kayunga",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.88693,
+      0.70089
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 5,
+   "sizeUnit": "acres",
+   "amenities": [
+    "Grazing paddocks",
+    "Seasonal stream",
+    "Murram road"
+   ],
+   "paragraphs": [
+    "Five acres of open grazing with a seasonal stream, currently used for a small dairy herd. The herd is not included.",
+    "Murram access gets tricky in the rainy season. Customary land; buyer should budget for titling."
+   ],
+   "mediaIds": [
+    "v44923",
+    "c004",
+    "v44923-1",
+    "v44923-2",
+    "v44923-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 26
+  },
+  {
+   "slug": "showcase-crater-view-land-near-fort-portal",
+   "title": "Crater-view land near Fort Portal",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 120000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Western",
+    "district": "Kabarole",
+    "area": "Fort Portal",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      30.2753,
+      0.6755
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 2,
+   "sizeUnit": "acres",
+   "amenities": [
+    "Crater lake views",
+    "Fertile soil",
+    "Freehold title"
+   ],
+   "paragraphs": [
+    "Two acres of rolling green land overlooking the crater lakes, twenty minutes from Fort Portal city. Cool climate year-round.",
+    "Great for an eco-lodge or tea. Freehold title in the seller’s names."
+   ],
+   "mediaIds": [
+    "v5565",
+    "c026",
+    "v5565-1",
+    "v5565-2",
+    "v5565-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 9
+  },
+  {
+   "slug": "showcase-hillside-plot-with-valley-views-in-kabale",
+   "title": "Hillside plot with valley views in Kabale",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 40000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Western",
+    "district": "Kabale",
+    "area": "Kabale",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      29.99275,
+      -1.25154
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 30,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Valley views",
+    "Terraced",
+    "Near town"
+   ],
+   "paragraphs": [
+    "Terraced hillside plot just outside Kabale town with views over the valley toward Lake Bunyonyi road.",
+    "Steep: building will need retaining walls. Price is negotiable."
+   ],
+   "mediaIds": [
+    "v2120",
+    "c015",
+    "v2120-1",
+    "v2120-2",
+    "v2120-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 17
+  },
+  {
+   "slug": "showcase-commercial-plot-on-the-gulu-kampala-road",
+   "title": "Commercial plot on the Gulu–Kampala road",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 70000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Northern",
+    "district": "Gulu",
+    "area": "Gulu",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.30476,
+      2.76942
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 50,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Road frontage",
+    "Leasehold title",
+    "Power available"
+   ],
+   "paragraphs": [
+    "Fifty decimals with direct frontage on the main road into Gulu city. Suitable for a fuel station, warehouse or shops.",
+    "Leasehold title with 41 years remaining."
+   ],
+   "mediaIds": [
+    "v22431",
+    "c024",
+    "v22431-1",
+    "v22431-2",
+    "v22431-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 12
+  },
+  {
+   "slug": "showcase-kibanja-plot-in-busiika-untitled",
+   "title": "Kibanja plot in Busiika (untitled)",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 18000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Luweero",
+    "area": "Busiika",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.49902,
+      0.62309
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 50,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Open land",
+    "Quiet area"
+   ],
+   "paragraphs": [
+    "Affordable fifty-decimal kibanja plot in Busiika, Luweero. Flat, open and easy to build on.",
+    "Important: this is a kibanja interest on someone else’s mailo land, not a title. Busuulu is paid to the landlord. Check with the area land committee before paying anything."
+   ],
+   "mediaIds": [
+    "v21577",
+    "c008",
+    "v21577-1",
+    "v21577-2",
+    "v21577-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 4
+  },
+  {
+   "slug": "showcase-one-acre-lakeside-land-in-kigo",
+   "title": "One-acre lakeside land in Kigo",
+   "purpose": "sale",
+   "type": "land",
+   "price": {
+    "amount": 600000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Kigo",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.58582,
+      0.20987
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 1,
+   "sizeUnit": "acres",
+   "amenities": [
+    "Lake frontage",
+    "Land title",
+    "Tarmac access"
+   ],
+   "paragraphs": [
+    "Rare lake-front acre on the Kigo peninsula, close to the Kampala–Entebbe Expressway exit.",
+    "Freehold title. The lower part is wetland-buffered, so buildable area is about 70%."
+   ],
+   "mediaIds": [
+    "v35107",
+    "c106",
+    "v35107-1",
+    "v35107-2",
+    "v35107-3"
+   ],
+   "featured": true,
+   "verified": true,
+   "daysAgo": 5
+  },
+  {
+   "slug": "showcase-cottage-by-the-waterfalls-in-sipi",
+   "title": "Cottage by the waterfalls in Sipi",
+   "purpose": "short_stay",
+   "type": "guest_house",
+   "price": {
+    "amount": 180000,
+    "currency": "UGX",
+    "period": "night"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Eastern",
+    "district": "Kapchorwa",
+    "area": "Sipi",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      34.37447,
+      1.33702
+     ]
+    }
+   },
+   "bedrooms": 2,
+   "bathrooms": 1,
+   "size": 45,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Waterfall views",
+    "Breakfast included",
+    "Hiking guides",
+    "Fireplace"
+   ],
+   "paragraphs": [
+    "A stone-and-timber cottage a short walk from the main Sipi falls. Two beds, a fireplace for cold evenings and breakfast on the deck.",
+    "Guides for the three-falls hike can be booked on arrival. Mobile signal is weak."
+   ],
+   "mediaIds": [
+    "v10990",
+    "c182",
+    "c183",
+    "v10990-1",
+    "v10990-2",
+    "v10990-3"
+   ],
+   "featured": true,
+   "verified": false,
+   "daysAgo": 2
+  },
+  {
+   "slug": "showcase-riverside-lodge-room-in-jinja",
+   "title": "Riverside lodge room in Jinja",
+   "purpose": "short_stay",
+   "type": "hotel",
+   "price": {
+    "amount": 250000,
+    "currency": "UGX",
+    "period": "night"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Eastern",
+    "district": "Jinja",
+    "area": "Jinja",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      33.20717,
+      0.44888
+     ]
+    }
+   },
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "size": 30,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "River views",
+    "Breakfast",
+    "Rafting bookings",
+    "Pool"
+   ],
+   "paragraphs": [
+    "Lodge room above the Nile with a private balcony. Breakfast is included and rafting trips leave from the gate.",
+    "Weekends book out early; weekday rates are lower."
+   ],
+   "mediaIds": [
+    "v49334",
+    "c174",
+    "v49334-1",
+    "v49334-2",
+    "v49334-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 6
+  },
+  {
+   "slug": "showcase-boutique-one-bedroom-short-stay-in-kololo",
+   "title": "Boutique one-bedroom short stay in Kololo",
+   "purpose": "short_stay",
+   "type": "serviced_apartment",
+   "price": {
+    "amount": 250000,
+    "currency": "UGX",
+    "period": "night"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kololo",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.60031,
+      0.33036
+     ]
+    }
+   },
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "size": 50,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Housekeeping",
+    "Wi-Fi",
+    "Netflix",
+    "Airport pickup on request",
+    "Generator"
+   ],
+   "paragraphs": [
+    "Bright white boutique apartment for business trips and weekends. Daily housekeeping, fast Wi-Fi and a work desk.",
+    "Minimum two nights. Airport pickup costs extra."
+   ],
+   "mediaIds": [
+    "v4046",
+    "c127",
+    "v4046-1",
+    "v4046-2",
+    "v4046-3"
+   ],
+   "featured": false,
+   "verified": true,
+   "daysAgo": 1
+  },
+  {
+   "slug": "showcase-serviced-studio-in-bugolobi",
+   "title": "Serviced studio in Bugolobi",
+   "purpose": "short_stay",
+   "type": "serviced_apartment",
+   "price": {
+    "amount": 160000,
+    "currency": "UGX",
+    "period": "night"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Bugolobi",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.61904,
+      0.32013
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "size": 32,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Kitchenette",
+    "Wi-Fi",
+    "Weekly cleaning",
+    "Parking"
+   ],
+   "paragraphs": [
+    "Minimalist studio for short work trips. Kitchenette, smart TV and a comfortable double bed.",
+    "Weekly and monthly rates available on request."
+   ],
+   "mediaIds": [
+    "v4488",
+    "c130",
+    "v4488-1",
+    "v4488-2",
+    "v4488-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 3
+  },
+  {
+   "slug": "showcase-guest-house-room-near-entebbe-airport",
+   "title": "Guest-house room near Entebbe airport",
+   "purpose": "short_stay",
+   "type": "guest_house",
+   "price": {
+    "amount": 85000,
+    "currency": "UGX",
+    "period": "night"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Entebbe",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.46396,
+      0.05047
+     ]
+    }
+   },
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "size": 18,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Airport shuttle",
+    "Breakfast",
+    "Wi-Fi"
+   ],
+   "paragraphs": [
+    "Simple, clean room ten minutes from Entebbe International Airport. Good for early flights and late arrivals.",
+    "Rooms are small and the walls are thin. Breakfast is basic but included."
+   ],
+   "mediaIds": [
+    "v4197",
+    "c131",
+    "v4197-1",
+    "v4197-2",
+    "v4197-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 4
+  },
+  {
+   "slug": "showcase-budget-lodge-room-in-kabalagala",
+   "title": "Budget lodge room in Kabalagala",
+   "purpose": "short_stay",
+   "type": "guest_house",
+   "price": {
+    "amount": 60000,
+    "currency": "UGX",
+    "period": "night"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kabalagala",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.60908,
+      0.30434
+     ]
+    }
+   },
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "size": 14,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "24-hour reception",
+    "Wi-Fi",
+    "Hot shower"
+   ],
+   "paragraphs": [
+    "No-frills lodge room in the middle of Kabalagala’s nightlife strip. Hot shower, fan and a lockable door.",
+    "Lively area: expect music until late on weekends."
+   ],
+   "mediaIds": [
+    "v21817",
+    "c134",
+    "v21817-1",
+    "v21817-2",
+    "v21817-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 8
+  },
+  {
+   "slug": "showcase-open-plan-office-floor-in-nakasero",
+   "title": "Open-plan office floor in Nakasero",
+   "purpose": "rent",
+   "type": "commercial",
+   "price": {
+    "amount": 6300,
+    "currency": "USD",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Nakasero",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.57969,
+      0.32597
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "size": 350,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Open plan",
+    "Lift",
+    "Backup generator",
+    "Basement parking",
+    "Fibre ready"
+   ],
+   "paragraphs": [
+    "A full 350 sqm floor in a modern Nakasero block, open plan with two meeting rooms and a kitchenette.",
+    "USD 18 per sqm per month plus service charge. Available immediately."
+   ],
+   "mediaIds": [
+    "v914",
+    "c172",
+    "v914-1",
+    "v914-2",
+    "v914-3"
+   ],
+   "featured": false,
+   "verified": true,
+   "daysAgo": 7
+  },
+  {
+   "slug": "showcase-corporate-office-suite-near-lugogo-bypass",
+   "title": "Corporate office suite near Lugogo bypass",
+   "purpose": "rent",
+   "type": "commercial",
+   "price": {
+    "amount": 4500,
+    "currency": "USD",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Lugogo",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.59973,
+      0.33242
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "size": 220,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Glass frontage",
+    "Lift",
+    "Parking",
+    "Security"
+   ],
+   "paragraphs": [
+    "Fitted office suite in a glass-fronted building near the Lugogo bypass. Reception, six offices and a boardroom.",
+    "Easy access from Nakawa and Kololo; parking is limited to four bays."
+   ],
+   "mediaIds": [
+    "v914",
+    "c173",
+    "v914-1",
+    "v914-2",
+    "v914-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 10
+  },
+  {
+   "slug": "showcase-warehouse-in-namanve-industrial-park",
+   "title": "Warehouse in Namanve industrial park",
+   "purpose": "rent",
+   "type": "commercial",
+   "price": {
+    "amount": 18000000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Mukono",
+    "area": "Namanve",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.69677,
+      0.35592
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "size": 2000,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Loading bays",
+    "High roof",
+    "Three-phase power",
+    "Truck yard"
+   ],
+   "paragraphs": [
+    "2,000 sqm warehouse with three loading bays, a high roof and a fenced truck yard inside the Namanve park.",
+    "Three-phase power and offices on a mezzanine. Minimum two-year lease."
+   ],
+   "mediaIds": [
+    "v21946",
+    "c140",
+    "v21946-1",
+    "v21946-2",
+    "v21946-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 16
+  },
+  {
+   "slug": "showcase-ground-floor-shop-in-kikuubo",
+   "title": "Ground-floor shop in Kikuubo",
+   "purpose": "rent",
+   "type": "commercial",
+   "price": {
+    "amount": 2500000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kikuubo",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.58086,
+      0.31042
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 20,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "High foot traffic",
+    "Lockable shutter",
+    "Storage loft"
+   ],
+   "paragraphs": [
+    "Busy ground-floor shop in the heart of Kikuubo, the city’s wholesale district. Shelving and a storage loft are already in place.",
+    "Goodwill applies and is negotiated separately with the outgoing tenant."
+   ],
+   "mediaIds": [
+    "v35382",
+    "c147",
+    "v35382-1",
+    "v35382-2",
+    "v35382-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 2
+  },
+  {
+   "slug": "showcase-restaurant-space-with-seating-in-kabalagala",
+   "title": "Restaurant space with seating in Kabalagala",
+   "purpose": "rent",
+   "type": "commercial",
+   "price": {
+    "amount": 6000000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kabalagala",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.60363,
+      0.30102
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "size": 180,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Kitchen fittings",
+    "Bar counter",
+    "Outdoor seating",
+    "Parking"
+   ],
+   "paragraphs": [
+    "Ready-to-trade restaurant space with a fitted kitchen, bar counter and seating for about sixty.",
+    "Previous tenant left good equipment, available for purchase."
+   ],
+   "mediaIds": [
+    "v29050",
+    "c056",
+    "v29050-1",
+    "v29050-2",
+    "v29050-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 11
+  },
+  {
+   "slug": "showcase-café-space-on-ntinda-main-road",
+   "title": "Café space on Ntinda main road",
+   "purpose": "rent",
+   "type": "commercial",
+   "price": {
+    "amount": 3200000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Ntinda",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.61127,
+      0.35254
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "size": 80,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Street frontage",
+    "Water and power",
+    "Seating area"
+   ],
+   "paragraphs": [
+    "Corner unit on Ntinda’s main road, already fitted as a café with counters and seating.",
+    "Evening parking is tight. Three months deposit."
+   ],
+   "mediaIds": [
+    "v4350",
+    "c061",
+    "v4350-1",
+    "v4350-2",
+    "v4350-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 5
+  },
+  {
+   "slug": "showcase-market-stall-in-nakawa-market",
+   "title": "Market stall in Nakawa market",
+   "purpose": "rent",
+   "type": "commercial",
+   "price": {
+    "amount": 350000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Nakawa",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.61102,
+      0.32841
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 6,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Covered stall",
+    "Busy section",
+    "Shared storage"
+   ],
+   "paragraphs": [
+    "A covered six-square-metre stall in the busy produce section of Nakawa market.",
+    "Market dues are paid separately to the vendors’ association."
+   ],
+   "mediaIds": [
+    "v992",
+    "c062",
+    "v992-1",
+    "v992-2",
+    "v992-3"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 1
+  },
+  {
+   "slug": "showcase-three-storey-commercial-building-in-mbarara",
+   "title": "Three-storey commercial building in Mbarara",
+   "purpose": "sale",
+   "type": "commercial",
+   "price": {
+    "amount": 1600000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Western",
+    "district": "Mbarara",
+    "area": "Mbarara",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      30.64971,
+      -0.60378
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 6,
+   "size": 900,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Fully let",
+    "Land title",
+    "Road frontage",
+    "Parking"
+   ],
+   "paragraphs": [
+    "Three storeys of shops and offices in central Mbarara, fully let to a bank agency, a pharmacy and small offices.",
+    "Monthly rent roll of about UGX 14M. Title and tenancy agreements available on request."
+   ],
+   "mediaIds": [
+    "v40634",
+    "c178",
+    "v40634-1",
+    "v40634-2",
+    "v40634-3"
+   ],
+   "featured": false,
+   "verified": true,
+   "daysAgo": 20
+  },
+  {
+   "slug": "showcase-single-room-muzigo-in-kawempe",
+   "title": "Single room (muzigo) in Kawempe",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 150000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kawempe",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.55555,
+      0.37697
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 12,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Shared washroom",
+    "Yaka meter",
+    "Water tap in compound"
+   ],
+   "paragraphs": [
+    "Basic single room in a row of rentals in Kawempe. Shared pit latrine and bathroom, a water tap in the compound and its own Yaka meter.",
+    "Cheap and close to taxis. Not self-contained."
+   ],
+   "mediaIds": [
+    "c029",
+    "c030",
+    "c039"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 1
+  },
+  {
+   "slug": "showcase-single-room-near-kasubi",
+   "title": "Single room near Kasubi",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 120000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Kasubi",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.55169,
+      0.33346
+     ]
+    }
+   },
+   "bedrooms": 0,
+   "bathrooms": 0,
+   "size": 10,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Shared washroom",
+    "Shared meter"
+   ],
+   "paragraphs": [
+    "Small single room in Kasubi, shared facilities, suitable for one person starting out.",
+    "Power is on a shared meter split between tenants."
+   ],
+   "mediaIds": [
+    "c055",
+    "c072"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 3
+  },
+  {
+   "slug": "showcase-double-room-self-contained-in-kireka",
+   "title": "Double room self-contained in Kireka",
+   "purpose": "rent",
+   "type": "house",
+   "price": {
+    "amount": 250000,
+    "currency": "UGX",
+    "period": "month"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Wakiso",
+    "area": "Kireka",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.64497,
+      0.34739
+     ]
+    }
+   },
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "size": 20,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Self-contained",
+    "Yaka meter",
+    "Fenced compound"
+   ],
+   "paragraphs": [
+    "Self-contained double room (sitting room and bedroom) in a fenced compound in Kireka.",
+    "Murram road; it can get muddy in the rainy season."
+   ],
+   "mediaIds": [
+    "c084",
+    "c044",
+    "c059"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 2
+  },
+  {
+   "slug": "showcase-row-of-six-rentals-for-sale-in-bwaise",
+   "title": "Row of six rentals for sale in Bwaise",
+   "purpose": "sale",
+   "type": "house",
+   "price": {
+    "amount": 95000000,
+    "currency": "UGX",
+    "period": "total"
+   },
+   "location": {
+    "country": "Uganda",
+    "region": "Central",
+    "district": "Kampala",
+    "area": "Bwaise",
+    "coordinates": {
+     "type": "Point",
+     "coordinates": [
+      32.56259,
+      0.3586
+     ]
+    }
+   },
+   "bedrooms": 6,
+   "bathrooms": 2,
+   "size": 120,
+   "sizeUnit": "sqm",
+   "amenities": [
+    "Six rooms",
+    "Currently let",
+    "Kibanja"
+   ],
+   "paragraphs": [
+    "Six single rooms currently let at UGX 120,000 each per month. The building needs repairs to the roof and walls.",
+    "Flood-prone area near the channel; the land is a kibanja. Priced accordingly."
+   ],
+   "mediaIds": [
+    "c074",
+    "c076",
+    "c081"
+   ],
+   "featured": false,
+   "verified": false,
+   "daysAgo": 25
+  }
+ ]
+}
