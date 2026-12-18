@@ -72,6 +72,8 @@ async function createAuth() {
         enabled: true,
         // Google and Apple prove inbox ownership, so they join an existing account with the same email.
         disableImplicitLinking: false,
+        // Safe with the pre-hijack guard in databaseHooks.account below.
+        requireLocalEmailVerified: false,
         trustedProviders: ['google', 'apple'],
         allowDifferentEmails: false,
         allowUnlinkingAll: false,
