@@ -63,6 +63,10 @@ function credits(items) {
 
 async function seedShowcase({ force = false } = {}) {
   const expected = data.listings.length + data.enrich.length;
+  if (!force && (await state().findOne({ _id: "removed" }))) {
+    logger.info({ version: data.version }, "showcase removed by an administrator; not reseeding");
+    return { skipped: true, removed: true };
+  }
   if (!force && (await Property.countDocuments({ tags: TAG })) >= expected) {
     logger.info({ version: data.version }, "showcase already seeded");
     return { skipped: true };
@@ -117,17 +121,21 @@ async function seedShowcase({ force = false } = {}) {
   return { enriched, upserted };
 }
 
-/** Removes the new showcase listings and strips added media from preview ones. */
+const state = () => Property.db.collection("showcase_state");
+
+/** Deletes every sample listing (showcase and preview) and stops reseeding. */
 async function removeShowcase() {
-  const removed = await Property.deleteMany({ tags: TAG, slug: /^showcase-/ });
-  await Property.updateMany({ tags: TAG }, { $pull: { tags: TAG } });
+  const removed = await Property.deleteMany({ tags: { $in: [TAG, PREVIEW_TAG] } });
+  await state().updateOne({ _id: "removed" }, { $set: { at: new Date() } }, { upsert: true });
   return { removed: removed.deletedCount };
 }
 
 function maybeSeedShowcase() {
   if (process.env.SHOWCASE_SEED !== data.version) return;
   setTimeout(() => {
-    seedShowcase({ force: process.env.SHOWCASE_SEED_FORCE === "1" }).catch((error) =>
+    const force = process.env.SHOWCASE_SEED_FORCE === "1";
+    (force ? state().deleteOne({ _id: "removed" }) : Promise.resolve())
+      .then(() => seedShowcase({ force })).catch((error) =>
       logger.error({ errorType: error.name, message: error.message }, "showcase seed failed"),
     );
   }, 2000).unref();
