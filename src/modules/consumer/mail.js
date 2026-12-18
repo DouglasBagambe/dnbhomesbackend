@@ -32,16 +32,17 @@ function createMailer(values = process.env, { fetchImpl = global.fetch, transpor
           try { response = await fetchImpl('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${values.RESEND_API_KEY}`, 'Content-Type': 'application/json', 'Idempotency-Key': idempotencyKey }, body: JSON.stringify({ ...payload, to: [input.email] }), signal: AbortSignal.timeout(10000) }); }
           catch { retry = true; throw unavailable(); }
           // Never log/read provider error payloads: they can contain addresses or content.
-          if (!response.ok) { retry = response.status === 429 || response.status >= 500; await response.body?.cancel(); throw unavailable(); }
+          if (!response.ok) { retry = response.status === 429 || response.status >= 500; require('../../config/logger').warn({ code: 'MAIL_PROVIDER_REJECTED', provider: 'resend', status: response.status }, 'account email not delivered'); await response.body?.cancel(); throw unavailable(); }
           await response.body?.cancel();
           return;
         }
-        if (values.CONSUMER_MAIL_DRIVER !== 'smtp' || !values.SMTP_HOST || !values.SMTP_USER || !values.SMTP_PASSWORD || !values.CONSUMER_MAIL_FROM) throw unavailable();
+        if (values.CONSUMER_MAIL_DRIVER !== 'smtp' || !values.SMTP_HOST || !values.SMTP_USER || !values.SMTP_PASSWORD || !values.CONSUMER_MAIL_FROM) { require('../../config/logger').warn({ code: 'MAIL_NOT_CONFIGURED', driver: values.CONSUMER_MAIL_DRIVER || 'none' }, 'account email not delivered'); throw unavailable(); }
         const transport = transportFactory({ host: values.SMTP_HOST, port: Number(values.SMTP_PORT || 465), secure: values.SMTP_PORT !== '587', requireTLS: true, auth: { user: values.SMTP_USER, pass: values.SMTP_PASSWORD }, connectionTimeout: 10000, socketTimeout: 15000 });
         try { await transport.sendMail(payload); return; }
         catch (error) {
           // SMTP has no idempotency facility. Only retry failures before message submission.
           retry = error.command === 'CONN' && ['ECONNECTION', 'ETIMEDOUT', 'ESOCKET'].includes(error.code);
+          require('../../config/logger').warn({ code: 'MAIL_PROVIDER_REJECTED', provider: 'smtp', smtpCode: error.code, responseCode: error.responseCode }, 'account email not delivered');
           throw unavailable();
         } finally { transport.close?.(); }
       } catch {
