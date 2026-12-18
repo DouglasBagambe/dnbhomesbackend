@@ -79,7 +79,7 @@ async function createAuth() {
     socialProviders: socialProviders(),
     verification: { modelName: 'consumerVerification' },
     session: { modelName: 'consumerSession', expiresIn: 7 * 86400, updateAge: 86400, freshAge: 300, cookieCache: { enabled: false } },
-    emailAndPassword: { enabled: true, minPasswordLength: 12, maxPasswordLength: 128, requireEmailVerification: true, revokeSessionsOnPasswordReset: true },
+    emailAndPassword: { enabled: true, minPasswordLength: 12, maxPasswordLength: 128, requireEmailVerification: process.env.CONSUMER_REQUIRE_EMAIL_VERIFICATION !== 'false', revokeSessionsOnPasswordReset: true },
     emailVerification: { sendOnSignUp: true, autoSignInAfterVerification: true },
     rateLimit: { enabled: true, storage: 'database', modelName: 'consumerRateLimit', window: 60, max: 60, customRules: { '/sign-in/email': { window: 900, max: 10 }, '/sign-up/email': { window: 900, max: 5 } } },
     advanced: { cookiePrefix: 'homes-consumer', useSecureCookies: baseURL.startsWith('https:'), ipAddress: { ipAddressHeaders: ['x-homes-client-ip'] } },
