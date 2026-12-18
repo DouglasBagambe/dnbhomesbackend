@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const data = require("../scripts/data/showcase-v2.json");
+const data = require("../scripts/data/showcase-v3.json");
 const preview = require("../scripts/data/uganda-preview-properties.json");
 const Property = require("../src/modules/properties/property.model");
 const { validateProperty } = require("../src/modules/properties/property.validation");
@@ -31,9 +31,17 @@ test("every showcase listing is a valid, credited, unverified record", () => {
   for (const item of Object.values(data.media)) assert.ok(item.credit && item.alt);
 });
 
-test("enrichment targets existing preview listings and mostly adds video", () => {
+test("enrichment targets existing preview listings; nearly every home has video", () => {
   const slugs = new Set(preview.map((p) => p.slug));
   for (const entry of data.enrich) assert.ok(slugs.has(entry.slug));
-  const withVideo = data.enrich.filter((e) => e.video).length + data.listings.filter((l) => l.mediaIds.some((id) => data.media[id].type === "video")).length;
-  assert.ok(withVideo >= 85, `only ${withVideo} listings with video`);
+  const all = [...data.enrich, ...data.listings];
+  const withVideo = all.filter((l) => l.mediaIds.some((id) => data.media[id].type === "video")).length;
+  assert.ok(withVideo / all.length >= 0.9, `only ${withVideo}/${all.length} listings with video`);
+  for (const e of data.enrich) assert.ok(e.mediaIds.some((id) => data.media[id].type === "image"), e.slug);
+});
+
+test("no photo or clip is shared between two homes", () => {
+  const ids = [...data.enrich, ...data.listings].flatMap((l) => l.mediaIds);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const item of Object.values(data.media)) assert.match(item.release, /^showcase-media-v[23]$/);
 });
