@@ -70,7 +70,8 @@ async function createAuth() {
       modelName: 'consumerCredential',
       accountLinking: {
         enabled: true,
-        disableImplicitLinking: true,
+        // Google and Apple prove inbox ownership, so they join an existing account with the same email.
+        disableImplicitLinking: false,
         trustedProviders: ['google', 'apple'],
         allowDifferentEmails: false,
         allowUnlinkingAll: false,
@@ -84,10 +85,25 @@ async function createAuth() {
     rateLimit: { enabled: true, storage: 'database', modelName: 'consumerRateLimit', window: 60, max: 60, customRules: { '/sign-in/email': { window: 900, max: 10 }, '/sign-up/email': { window: 900, max: 5 } } },
     advanced: { cookiePrefix: 'homes-consumer', useSecureCookies: baseURL.startsWith('https:'), ipAddress: { ipAddressHeaders: ['x-homes-client-ip'] } },
     logger: { disabled: true },
-    databaseHooks: { user: {
-      create: { before: async user => { validateProfile(user); return { data: user }; } },
-      update: { before: async user => { validateProfile(user); return { data: user }; } },
-    } },
+    databaseHooks: {
+      user: {
+        create: { before: async user => { validateProfile(user); return { data: user }; } },
+        update: { before: async user => { validateProfile(user); return { data: user }; } },
+      },
+      account: { create: { before: async (account, ctx) => {
+        // Pre-hijack guard: when a verified provider claims an account whose email was never
+        // verified, an unknown party may know its password. Drop that password and its sessions.
+        if (!['google', 'apple'].includes(account.providerId) || !ctx?.context?.internalAdapter) return { data: account };
+        const adapter = ctx.context.internalAdapter;
+        const user = await adapter.findUserById(account.userId);
+        if (user && !user.emailVerified) {
+          for (const existing of await adapter.findAccounts(account.userId))
+            if (existing.providerId === 'credential') await adapter.deleteAccount(existing.id);
+          await adapter.deleteUserSessions(account.userId);
+        }
+        return { data: account };
+      } } },
+    },
     plugins: [bearer({ requireSignature: true }), emailOTP({ otpLength: 6, expiresIn: 600, allowedAttempts: 5, storeOTP: 'hashed', disableSignUp: true, overrideDefaultEmailVerification: true, sendVerificationOTP: sendCode })],
   });
   await Promise.all([
@@ -115,7 +131,8 @@ async function identity(req, required = true) {
   // Cookie auth stays on the web BFF; public consumer APIs accept explicit signed bearer sessions only.
   const auth = await getAuth();
   const session = await auth.api.getSession({ headers: new Headers({ authorization }) });
-  if (!session || !session.user.emailVerified) throw new AppError(401, 'SESSION_EXPIRED', 'Your session has ended. Please sign in again.');
+  const verificationRequired = process.env.CONSUMER_REQUIRE_EMAIL_VERIFICATION !== 'false';
+  if (!session || (verificationRequired && !session.user.emailVerified)) throw new AppError(401, 'SESSION_EXPIRED', 'Your session has ended. Please sign in again.');
   return session;
 }
 async function handler(req, res, next) {
