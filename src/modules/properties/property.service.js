@@ -33,6 +33,7 @@ const allowedFields = [
   "status",
   "legacyAgent",
   "availabilityStatus",
+  "expiresAt",
 ];
 const pick = (body) =>
   Object.fromEntries(

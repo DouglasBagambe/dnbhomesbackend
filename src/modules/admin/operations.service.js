@@ -209,10 +209,43 @@ const bulkChanges = {
   unverify: { verificationStatus: "unverified" },
   feature: { featured: true },
   unfeature: { featured: false },
+  expire7: () => ({ expiresAt: new Date(Date.now() + 7 * 86400000) }),
+  expire30: () => ({ expiresAt: new Date(Date.now() + 30 * 86400000) }),
+  noexpiry: { expiresAt: null },
 };
-async function bulk(body, actor) {
+const DELETE_ACTION = "delete";
+async function bulkDelete(ids, body, actor, role) {
+  if (role !== "super_admin")
+    throw new AppError(403, "FORBIDDEN", "Only a super administrator can permanently delete listings");
+  if (body.confirmation !== "DELETE")
+    throw badRequest("Type DELETE to permanently delete the selected listings");
+  const results = [];
+  for (const id of ids) {
+    try {
+      await permanentDelete(id, { confirmed: true, confirmation: "DELETE" }, actor);
+      results.push({ id, success: true });
+    } catch (e) {
+      results.push({ id, success: false, message: e.status < 500 ? e.message : "Unable to delete this property" });
+    }
+  }
+  return {
+    results,
+    succeeded: results.filter((r) => r.success).length,
+    failed: results.filter((r) => !r.success).length,
+  };
+}
+// Listings with an expiry date are archived automatically once it passes.
+async function archiveExpired() {
+  const due = await Property.find({ expiresAt: { $ne: null, $lte: new Date() }, status: { $ne: "archived" }, deletionPending: { $ne: true } }).select("_id title").lean();
+  for (const item of due) {
+    await Property.updateOne({ _id: item._id }, { $set: { status: "archived", archivedAt: new Date() } });
+    require("../../config/logger").info({ event: "PROPERTY_AUTO_ARCHIVED", propertyId: String(item._id) }, "Expired listing archived");
+  }
+  return due.length;
+}
+async function bulk(body, actor, role) {
   if (
-    !bulkChanges[body.action] ||
+    (!bulkChanges[body.action] && body.action !== DELETE_ACTION) ||
     !Array.isArray(body.ids) ||
     !body.ids.length ||
     body.ids.length > 100
@@ -220,19 +253,21 @@ async function bulk(body, actor) {
     throw badRequest("Choose an allowed action and 1–100 properties");
   const ids = [...new Set(body.ids)];
   ids.forEach(identifier);
+  if (body.action === DELETE_ACTION) return bulkDelete(ids, body, actor, role);
   const results = [];
   for (const id of ids) {
     try {
+      const change = typeof bulkChanges[body.action] === "function" ? bulkChanges[body.action]() : bulkChanges[body.action];
       const item = await require("../properties/property.service").update(
         id,
-        bulkChanges[body.action],
+        change,
       );
       await audit.record(
         actor,
         `property.bulk.${body.action}`,
         "Property",
         item.id,
-        { title: item.title, ...bulkChanges[body.action] },
+        { title: item.title, ...change },
       );
       results.push({ id, success: true });
     } catch (e) {
@@ -369,6 +404,7 @@ module.exports = {
   dependencies,
   permanentDelete,
   bulk,
+  archiveExpired,
   updateAdmin,
   dashboard,
   bulkChanges,

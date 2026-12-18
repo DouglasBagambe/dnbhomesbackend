@@ -37,8 +37,19 @@ router.post(
   "/properties/bulk",
   allowRoles("super_admin", "admin"),
   asyncHandler(async (req, res) =>
-    res.json({ data: await operations.bulk(req.body, req.admin.id) }),
+    res.json({ data: await operations.bulk(req.body, req.admin.id, req.admin.role) }),
   ),
+);
+router.post(
+  "/showcase/remove",
+  allowRoles("super_admin"),
+  asyncHandler(async (req, res) => {
+    if (req.body?.confirmation !== "DELETE")
+      return res.status(400).json({ error: { code: "BAD_REQUEST", message: "Type DELETE to remove every showcase listing" } });
+    const result = await require("../showcase/showcase-seed").removeShowcase();
+    await require("../audit/audit.service").record(req.admin.id, "showcase.remove", "Property", null, result);
+    res.json({ data: result });
+  }),
 );
 router.get(
   "/properties/:id/dependencies",

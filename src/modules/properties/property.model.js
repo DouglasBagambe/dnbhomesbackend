@@ -106,6 +106,7 @@ const schema = new mongoose.Schema(
       position: String,
     },
     featured: { type: Boolean, default: false, index: true },
+    expiresAt: { type: Date, default: null, index: true },
     verificationStatus: {
       type: String,
       enum: ["unverified", "pending", "verified", "rejected"],
